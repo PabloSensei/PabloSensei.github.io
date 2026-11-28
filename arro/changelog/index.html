@@ -49,7 +49,7 @@
     <canvas data-art="arro" data-t="1.2" aria-hidden="true"></canvas>
     <div class="wrap">
       <h1 class="brand" id="page-h">Changelog</h1>
-      <p class="lede">All <span data-arro-count>33</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.1.32</span>, from <span data-arro-date>26 Nov 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
+      <p class="lede">All <span data-arro-count>34</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.1.33</span>, from <span data-arro-date>28 Nov 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
     </div>
   </section>
 
@@ -81,11 +81,73 @@
 
     <div class="releases" id="releases">
     <!-- releases:start -->
-    <article class="release is-latest" id="v0.1.32" data-version="0.1.32" data-total="34">
+    <article class="release is-latest" id="v0.1.33" data-version="0.1.33" data-total="23">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.1.33" aria-label="Link to Arro 0.1.33">#</a>
+        <h2><span class="rel-name">Arro</span> 0.1.33</h2>
+        <p class="rel-meta"><time datetime="2026-11-28T19:13:17Z">28 November 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.33">Release page</a></p>
+      </header>
+      <p class="rel-summary">A release from a day of using Arro the way you would: open a project, write code, run it, test it, debug it, commit it. Everything that got in the way along that path is fixed here.</p>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Running and building <span class="count">4</span></h3>
+        <ul>
+          <li data-text="builds that arro starts for itself (a build before a run, a test run, build project, recompile) skip the code checks a project binds to its build: checkstyle, spring-javaformat, pmd, spotbugs, spotless, license and enforcer checks no longer stop a run because a line is formatted differently. settings | build tools | maven has a switch for it, on by default. goals you run yourself run as written.">Builds that Arro starts for itself (a build before a run, a test run, Build Project, Recompile) skip the code checks a project binds to its build: Checkstyle, spring-javaformat, PMD, SpotBugs, Spotless, license and Enforcer checks no longer stop a run because a line is formatted differently. <strong>Settings | Build Tools | Maven</strong> has a switch for it, on by default. Goals you run yourself run as written.</li>
+          <li data-text="a failed build names what broke right under build failed: the maven goal that failed or the gradle reason, and the cannot run notification says the same.">A failed build names what broke right under <code>Build failed</code>: the Maven goal that failed or the Gradle reason, and the <strong>Cannot run</strong> notification says the same.</li>
+          <li data-text="the status bar shows syncing maven project… while the project model is read. build | reload project reads it again, and a failed sync or a run before the first sync offers reload project in its notification.">The status bar shows <strong>Syncing Maven project…</strong> while the project model is read. <strong>Build | Reload Project</strong> reads it again, and a failed sync or a run before the first sync offers <strong>Reload Project</strong> in its notification.</li>
+          <li data-text="a build error on a line of a file that got shorter on disk no longer closes arro.">A build error on a line of a file that got shorter on disk no longer closes Arro.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Tests <span class="count">4</span></h3>
+        <ul>
+          <li data-text="a class or a package in the tests window shows the result of its tests: red when one failed, running while one runs.">A class or a package in the Tests window shows the result of its tests: red when one failed, running while one runs.</li>
+          <li data-text="a double click on a test opens its source; a frame of a library in the stack trace opens the library source.">A double click on a test opens its source; a frame of a library in the stack trace opens the library source.</li>
+          <li data-text="the project tree has run 'tests in …' and debug 'tests in …' for a test folder, a test package and a test class.">The project tree has <strong>Run 'Tests in …'</strong> and <strong>Debug 'Tests in …'</strong> for a test folder, a test package and a test class.</li>
+          <li data-text="ctrl+shift+t goes straight to the test when there is only one."><strong>Ctrl+Shift+T</strong> goes straight to the test when there is only one.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="new">
+        <h3><span class="kind-mark" aria-hidden="true"></span>New <span class="count">5</span></h3>
+        <ul>
+          <li data-text="a new maven project gets the maven wrapper (mvnw, mvnw.cmd) without maven installed on the machine: the first build downloads maven from maven central. a new gradle project without gradle installed offers to download gradle on the first build, as the wizard now says.">A new Maven project gets the Maven Wrapper (<code>mvnw</code>, <code>mvnw.cmd</code>) without Maven installed on the machine: the first build downloads Maven from Maven Central. A new Gradle project without Gradle installed offers to download Gradle on the first build, as the wizard now says.</li>
+          <li data-text="the new project opens its main class with the caret inside main.">The new project opens its main class with the caret inside <code>main</code>.</li>
+          <li data-text="the wizard shows the name is empty only after you touched the name or pressed create, and a double or triple click on a field puts the input there.">The wizard shows <strong>The name is empty</strong> only after you touched the name or pressed Create, and a double or triple click on a field puts the input there.</li>
+          <li data-text="file | new | project… opens the wizard in a window of its own at a size that fits its fields."><strong>File | New | Project…</strong> opens the wizard in a window of its own at a size that fits its fields.</li>
+          <li data-text="file | new has java class, file, scratch file, directory and package for the folder of the open file. a new class puts the caret inside its body."><strong>File | New</strong> has Java Class, File, Scratch File, Directory and Package for the folder of the open file. A new class puts the caret inside its body.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Windows <span class="count">2</span></h3>
+        <ul>
+          <li data-text="file | close project brings back the welcome screen when it closes the last project window; with other projects open, it only closes the window."><strong>File | Close Project</strong> brings back the welcome screen when it closes the last project window; with other projects open, it only closes the window.</li>
+          <li data-text="a window opened from arro (a project from the welcome screen, new project, open recent) opens on the display of the window it came from.">A window opened from Arro (a project from the welcome screen, New Project, Open Recent) opens on the display of the window it came from.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor <span class="count">7</span></h3>
+        <ul>
+          <li data-text="alt+enter lists the imports of the jdk first, then the packages of your project, then the libraries."><strong>Alt+Enter</strong> lists the imports of the JDK first, then the packages of your project, then the libraries.</li>
+          <li data-text="the preview of a fix shows only the lines it changes.">The preview of a fix shows only the lines it changes.</li>
+          <li data-text="enter after an opening brace that has no partner adds the closing brace below."><strong>Enter</strong> after an opening brace that has no partner adds the closing brace below.</li>
+          <li data-text="ctrl+alt+o (optimize imports) removes unused imports again, and says so when there is nothing to change."><strong>Ctrl+Alt+O</strong> (Optimize Imports) removes unused imports again, and says so when there is nothing to change.</li>
+          <li data-text="a refactoring that cannot be done (extract method, extract variable and the others) says why next to the caret instead of doing nothing.">A refactoring that cannot be done (Extract Method, Extract Variable and the others) says why next to the caret instead of doing nothing.</li>
+          <li data-text="run | evaluate expression starts with the selection or the word under the caret."><strong>Run | Evaluate Expression</strong> starts with the selection or the word under the caret.</li>
+          <li data-text="typing into a search or go to line field with an input method or a remote keyboard goes into the field, not into the editor behind it.">Typing into a search or Go to Line field with an input method or a remote keyboard goes into the field, not into the editor behind it.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Project tree <span class="count">1</span></h3>
+        <ul>
+          <li data-text="cut, copy and paste are in the context menu of the project tree.">Cut, Copy and Paste are in the context menu of the project tree.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.32" data-version="0.1.32" data-total="34">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.32" aria-label="Link to Arro 0.1.32">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.32</h2>
-        <p class="rel-meta"><time datetime="2026-11-26T21:25:04Z">26 November 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.32">Release page</a></p>
+        <p class="rel-meta"><time datetime="2026-11-26T21:25:04Z">26 November 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.32">Release page</a></p>
       </header>
       <p class="rel-summary">Run configurations of IntelliJ IDEA come over with your project, the Run/Debug Configurations window gets a compact new layout, and a release of safety and care: Arro asks before it runs the build of a project it has not seen, keeps your text and settings out of harm's way, and gets a violet dark theme, Nightfall.</p>
       <section class="rel-group" data-kind="improved">

@@ -1,63 +1,284 @@
 {
  "repo": "PabloSensei/arro",
- "generatedAt": "2026-11-26T21:25:06.304Z",
+ "generatedAt": "2026-11-28T19:13:15.640Z",
  "latest": {
-  "version": "0.1.32",
-  "tag": "v0.1.32",
-  "date": "2026-11-26T21:25:04Z",
-  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.32",
+  "version": "0.1.33",
+  "tag": "v0.1.33",
+  "date": "2026-11-28T19:13:17Z",
+  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.33",
   "assets": [
    {
-    "name": "arro-0.1.32-windows-x86_64.zip",
+    "name": "arro-0.1.33-windows-x86_64.zip",
     "os": "windows",
     "label": "Windows 11 · x86-64 · zip",
     "order": 0,
-    "size": 89508737,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.32/arro-0.1.32-windows-x86_64.zip"
+    "size": 89563678,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-windows-x86_64.zip"
    },
    {
-    "name": "arro_0.1.32_amd64.deb",
+    "name": "arro_0.1.33_amd64.deb",
     "os": "linux",
     "label": "Debian, Ubuntu · .deb",
     "order": 1,
-    "size": 87683242,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.32/arro_0.1.32_amd64.deb"
+    "size": 87813130,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro_0.1.33_amd64.deb"
    },
    {
-    "name": "arro-0.1.32-1.x86_64.rpm",
+    "name": "arro-0.1.33-1.x86_64.rpm",
     "os": "linux",
     "label": "Fedora, RHEL, openSUSE · .rpm",
     "order": 2,
-    "size": 101136955,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.32/arro-0.1.32-1.x86_64.rpm"
+    "size": 101162146,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-1.x86_64.rpm"
    },
    {
-    "name": "arro-0.1.32-linux-x86_64.tar.gz",
+    "name": "arro-0.1.33-linux-x86_64.tar.gz",
     "os": "linux",
     "label": "Any glibc 2.35+ distro · tar.gz",
     "order": 3,
-    "size": 101526017,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.32/arro-0.1.32-linux-x86_64.tar.gz"
+    "size": 101551924,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-linux-x86_64.tar.gz"
    },
    {
-    "name": "arro-0.1.32-macos-aarch64.dmg",
+    "name": "arro-0.1.33-macos-aarch64.dmg",
     "os": "macos",
     "label": "Apple silicon · .dmg",
     "order": 4,
-    "size": 96268163,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.32/arro-0.1.32-macos-aarch64.dmg"
+    "size": 96354329,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-macos-aarch64.dmg"
    },
    {
-    "name": "arro-0.1.32-macos-aarch64.zip",
+    "name": "arro-0.1.33-macos-aarch64.zip",
     "os": "macos",
     "label": "Apple silicon · zip",
     "order": 5,
-    "size": 90059837,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.32/arro-0.1.32-macos-aarch64.zip"
+    "size": 90132424,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-macos-aarch64.zip"
    }
   ]
  },
  "releases": [
+  {
+   "version": "0.1.33",
+   "tag": "v0.1.33",
+   "date": "2026-11-28T19:13:17Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.33",
+   "prerelease": false,
+   "summary": [
+    "A release from a day of using Arro the way you would: open a project, write code, run it, test it, debug it, commit it. Everything that got in the way along that path is fixed here."
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "Running and building",
+     "items": [
+      {
+       "html": "Builds that Arro starts for itself (a build before a run, a test run, Build Project, Recompile) skip the code checks a project binds to its build: Checkstyle, spring-javaformat, PMD, SpotBugs, Spotless, license and Enforcer checks no longer stop a run because a line is formatted differently. <strong>Settings | Build Tools | Maven</strong> has a switch for it, on by default. Goals you run yourself run as written.",
+       "text": "Builds that Arro starts for itself (a build before a run, a test run, Build Project, Recompile) skip the code checks a project binds to its build: Checkstyle, spring-javaformat, PMD, SpotBugs, Spotless, license and Enforcer checks no longer stop a run because a line is formatted differently. Settings | Build Tools | Maven has a switch for it, on by default. Goals you run yourself run as written.",
+       "lead": null
+      },
+      {
+       "html": "A failed build names what broke right under <code>Build failed</code>: the Maven goal that failed or the Gradle reason, and the <strong>Cannot run</strong> notification says the same.",
+       "text": "A failed build names what broke right under Build failed: the Maven goal that failed or the Gradle reason, and the Cannot run notification says the same.",
+       "lead": null
+      },
+      {
+       "html": "The status bar shows <strong>Syncing Maven project…</strong> while the project model is read. <strong>Build | Reload Project</strong> reads it again, and a failed sync or a run before the first sync offers <strong>Reload Project</strong> in its notification.",
+       "text": "The status bar shows Syncing Maven project… while the project model is read. Build | Reload Project reads it again, and a failed sync or a run before the first sync offers Reload Project in its notification.",
+       "lead": null
+      },
+      {
+       "html": "A build error on a line of a file that got shorter on disk no longer closes Arro.",
+       "text": "A build error on a line of a file that got shorter on disk no longer closes Arro.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Tests",
+     "items": [
+      {
+       "html": "A class or a package in the Tests window shows the result of its tests: red when one failed, running while one runs.",
+       "text": "A class or a package in the Tests window shows the result of its tests: red when one failed, running while one runs.",
+       "lead": null
+      },
+      {
+       "html": "A double click on a test opens its source; a frame of a library in the stack trace opens the library source.",
+       "text": "A double click on a test opens its source; a frame of a library in the stack trace opens the library source.",
+       "lead": null
+      },
+      {
+       "html": "The project tree has <strong>Run 'Tests in …'</strong> and <strong>Debug 'Tests in …'</strong> for a test folder, a test package and a test class.",
+       "text": "The project tree has Run 'Tests in …' and Debug 'Tests in …' for a test folder, a test package and a test class.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Ctrl+Shift+T</strong> goes straight to the test when there is only one.",
+       "text": "Ctrl+Shift+T goes straight to the test when there is only one.",
+       "lead": "Ctrl+Shift+T"
+      }
+     ]
+    },
+    {
+     "kind": "new",
+     "title": "New projects",
+     "items": [
+      {
+       "html": "A new Maven project gets the Maven Wrapper (<code>mvnw</code>, <code>mvnw.cmd</code>) without Maven installed on the machine: the first build downloads Maven from Maven Central. A new Gradle project without Gradle installed offers to download Gradle on the first build, as the wizard now says.",
+       "text": "A new Maven project gets the Maven Wrapper (mvnw, mvnw.cmd) without Maven installed on the machine: the first build downloads Maven from Maven Central. A new Gradle project without Gradle installed offers to download Gradle on the first build, as the wizard now says.",
+       "lead": null
+      },
+      {
+       "html": "The new project opens its main class with the caret inside <code>main</code>.",
+       "text": "The new project opens its main class with the caret inside main.",
+       "lead": null
+      },
+      {
+       "html": "The wizard shows <strong>The name is empty</strong> only after you touched the name or pressed Create, and a double or triple click on a field puts the input there.",
+       "text": "The wizard shows The name is empty only after you touched the name or pressed Create, and a double or triple click on a field puts the input there.",
+       "lead": null
+      },
+      {
+       "html": "<strong>File | New | Project…</strong> opens the wizard in a window of its own at a size that fits its fields.",
+       "text": "File | New | Project… opens the wizard in a window of its own at a size that fits its fields.",
+       "lead": "File | New | Project…"
+      },
+      {
+       "html": "<strong>File | New</strong> has Java Class, File, Scratch File, Directory and Package for the folder of the open file. A new class puts the caret inside its body.",
+       "text": "File | New has Java Class, File, Scratch File, Directory and Package for the folder of the open file. A new class puts the caret inside its body.",
+       "lead": "File | New"
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Windows",
+     "items": [
+      {
+       "html": "<strong>File | Close Project</strong> brings back the welcome screen when it closes the last project window; with other projects open, it only closes the window.",
+       "text": "File | Close Project brings back the welcome screen when it closes the last project window; with other projects open, it only closes the window.",
+       "lead": "File | Close Project"
+      },
+      {
+       "html": "A window opened from Arro (a project from the welcome screen, New Project, Open Recent) opens on the display of the window it came from.",
+       "text": "A window opened from Arro (a project from the welcome screen, New Project, Open Recent) opens on the display of the window it came from.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Editor",
+     "items": [
+      {
+       "html": "<strong>Alt+Enter</strong> lists the imports of the JDK first, then the packages of your project, then the libraries.",
+       "text": "Alt+Enter lists the imports of the JDK first, then the packages of your project, then the libraries.",
+       "lead": "Alt+Enter"
+      },
+      {
+       "html": "The preview of a fix shows only the lines it changes.",
+       "text": "The preview of a fix shows only the lines it changes.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Enter</strong> after an opening brace that has no partner adds the closing brace below.",
+       "text": "Enter after an opening brace that has no partner adds the closing brace below.",
+       "lead": "Enter"
+      },
+      {
+       "html": "<strong>Ctrl+Alt+O</strong> (Optimize Imports) removes unused imports again, and says so when there is nothing to change.",
+       "text": "Ctrl+Alt+O (Optimize Imports) removes unused imports again, and says so when there is nothing to change.",
+       "lead": "Ctrl+Alt+O"
+      },
+      {
+       "html": "A refactoring that cannot be done (Extract Method, Extract Variable and the others) says why next to the caret instead of doing nothing.",
+       "text": "A refactoring that cannot be done (Extract Method, Extract Variable and the others) says why next to the caret instead of doing nothing.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Run | Evaluate Expression</strong> starts with the selection or the word under the caret.",
+       "text": "Run | Evaluate Expression starts with the selection or the word under the caret.",
+       "lead": "Run | Evaluate Expression"
+      },
+      {
+       "html": "Typing into a search or Go to Line field with an input method or a remote keyboard goes into the field, not into the editor behind it.",
+       "text": "Typing into a search or Go to Line field with an input method or a remote keyboard goes into the field, not into the editor behind it.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Project tree",
+     "items": [
+      {
+       "html": "Cut, Copy and Paste are in the context menu of the project tree.",
+       "text": "Cut, Copy and Paste are in the context menu of the project tree.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 5,
+    "improved": 18,
+    "fixed": 0,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.1.33-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 89563678,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.1.33_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 87813130,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro_0.1.33_amd64.deb"
+    },
+    {
+     "name": "arro-0.1.33-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 101162146,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.1.33-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 101551924,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.1.33-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 96354329,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.1.33-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 90132424,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-macos-aarch64.zip"
+    }
+   ]
+  },
   {
    "version": "0.1.32",
    "tag": "v0.1.32",
