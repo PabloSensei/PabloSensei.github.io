@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bowyer · one native window for every AI coding agent you run</title>
-<meta name="description" content="Bowyer is a native, open-source app that gathers every Claude Code, Codex, OpenCode and DeepSeek session, on your computer and over SSH, into one searchable tree: the conversation, the context window, the cost, the changed files, and new turns from the window. Written in Rust with a GPU-rendered UI. Free for Windows, Linux and macOS.">
+<meta name="description" content="Bowyer is a native, open-source app that gathers every Claude Code, Codex, OpenCode, Pi, Google Antigravity and DeepSeek session, on your computer and over SSH, into one searchable tree: the conversation, the context window, the cost, the changed files, and new turns from the window. Written in Rust with a GPU-rendered UI. Free for Windows, Linux and macOS.">
 <link rel="canonical" href="https://pablosensei.github.io/bowyer/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Paweł Januszko">
 <meta property="og:title" content="Bowyer · one native window for every AI coding agent you run">
-<meta property="og:description" content="Every Claude Code, Codex, OpenCode and DeepSeek session, local and over SSH, in one fast native window. Context, cost, diffs and new turns. Windows, Linux and macOS.">
+<meta property="og:description" content="Every Claude Code, Codex, OpenCode, Pi, Google Antigravity and DeepSeek session, local and over SSH, in one fast native window. Context, cost, diffs and new turns. Windows, Linux and macOS.">
 <meta property="og:url" content="https://pablosensei.github.io/bowyer/">
 <meta property="og:image" content="https://pablosensei.github.io/assets/og/bowyer.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>(function(){var d=document.documentElement;d.className=d.className.replace("no-js","js")+(document.visibilityState==="visible"?" motion":"");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t)}catch(e){}})();</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bowyer","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 11, Linux, macOS","description":"One native window for every AI coding agent you run: Claude Code, Codex, OpenCode and DeepSeek sessions, local and over SSH.","url":"https://pablosensei.github.io/bowyer/","downloadUrl":"https://github.com/PabloSensei/bowyer/releases/latest","author":{"@type":"Person","name":"Paweł Januszko","url":"https://pablosensei.github.io/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bowyer","applicationCategory":"DeveloperApplication","operatingSystem":"Windows 11, Linux, macOS","description":"One native window for every AI coding agent you run: Claude Code, Codex, OpenCode, Pi, Google Antigravity and DeepSeek sessions, local and over SSH.","url":"https://pablosensei.github.io/bowyer/","downloadUrl":"https://github.com/PabloSensei/bowyer/releases/latest","author":{"@type":"Person","name":"Paweł Januszko","url":"https://pablosensei.github.io/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <script src="/assets/js/boxes.js" defer></script>
 <script src="/assets/js/site.js" defer></script>
 </head>
@@ -49,7 +49,7 @@
     <div class="wrap">
       <div>
         <h1 class="brand" id="bowyer-h">Bowyer</h1>
-        <p class="lede">One native window for every AI coding agent you run. <span>Claude Code, Codex, OpenCode and DeepSeek sessions, on this computer and over SSH, in one searchable tree.</span></p>
+        <p class="lede">One native window for every AI coding agent you run. <span>Claude Code, Codex, OpenCode, Pi, Google Antigravity and DeepSeek sessions, on this computer and over SSH, in one searchable tree.</span></p>
         <div class="dl-cta">
           <a class="btn btn--arro" href="https://github.com/PabloSensei/bowyer/releases/latest" data-download-primary>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.4 7 8 10.6 11.6 7M2.8 13.6h10.4"/></svg>
@@ -114,7 +114,7 @@
   <section class="section wrap" aria-labelledby="why-h">
     <h2 class="h-section reveal" id="why-h" style="margin-bottom:20px">Why Bowyer</h2>
     <ul class="claims reveal">
-      <li><h3 class="brand">Every agent, one place</h3><p>Claude Code, Codex, OpenCode and DeepSeek each keep their history in their own folder, their own format and their own terminal. Bowyer reads all of them and shows every session you ever ran, on this machine and on your servers, in one tree you can search as you type.</p></li>
+      <li><h3 class="brand">Every agent, one place</h3><p>Claude Code, Codex, OpenCode, Pi, Google Antigravity and DeepSeek each keep their history in their own folder, their own format and their own terminal. Bowyer reads all of them and shows every session you ever ran, on this machine and on your servers, in one tree you can search as you type.</p></li>
       <li><h3 class="brand">Native and fast</h3><p>Rust from top to bottom and a GPU-rendered UI on GPUI, the same foundation as Arro. No Electron, no web view. Hundreds of sessions load in a moment.</p></li>
       <li><h3 class="brand">Watch them all at once</h3><p>Mission control lays every running agent out in a grid of live cards: what each one is doing, how full its context is and what its turn costs. Answer a permission question on the card, or click it to jump into the session.</p></li>
       <li><h3 class="brand">Your files stay yours</h3><p>Bowyer only reads what the agents write. Folders, pins, names and notes live in its own database, and your agents keep working exactly as before, with or without the window open.</p></li>
@@ -126,7 +126,7 @@
   <section class="section wrap" id="features" aria-labelledby="features-h">
     <div class="section-head reveal">
       <h2 class="h-section" id="features-h">What it does</h2>
-      <p>Reads the sessions of Claude Code and OpenCode every day, Codex and DeepSeek Harness too, on this computer and on any host you reach over SSH.</p>
+      <p>Reads the sessions of Claude Code, OpenCode, Pi and Google Antigravity, Codex and DeepSeek Harness too, on this computer and on any host you reach over SSH.</p>
     </div>
 
     <div class="feature">
@@ -225,7 +225,7 @@
   <section class="section wrap" id="download" aria-labelledby="download-h">
     <div class="section-head reveal">
       <h2 class="h-section" id="download-h">Download <span class="mono ver-small">0.1.12</span></h2>
-      <p>Free. Every file has a <code>.sha256</code> checksum next to it on the <a href="https://github.com/PabloSensei/bowyer/releases/latest">release page</a>. Bowyer does not bundle the agents: install Claude Code, Codex, OpenCode or DeepSeek Harness the usual way, and Bowyer finds their sessions.</p>
+      <p>Free. Every file has a <code>.sha256</code> checksum next to it on the <a href="https://github.com/PabloSensei/bowyer/releases/latest">release page</a>. Bowyer does not bundle the agents: install Claude Code, Codex, OpenCode, Pi, Antigravity or DeepSeek Harness the usual way, and Bowyer finds their sessions.</p>
     </div>
     <div class="coupon reveal"><div class="downloads">
     <!-- bowyer-downloads:start -->
