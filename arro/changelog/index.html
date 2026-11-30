@@ -49,7 +49,7 @@
     <canvas data-art="arro" data-t="1.2" aria-hidden="true"></canvas>
     <div class="wrap">
       <h1 class="brand" id="page-h">Changelog</h1>
-      <p class="lede">All <span data-arro-count>34</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.1.33</span>, from <span data-arro-date>28 Nov 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
+      <p class="lede">All <span data-arro-count>35</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.1.34</span>, from <span data-arro-date>30 Nov 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
     </div>
   </section>
 
@@ -81,11 +81,95 @@
 
     <div class="releases" id="releases">
     <!-- releases:start -->
-    <article class="release is-latest" id="v0.1.33" data-version="0.1.33" data-total="23">
+    <article class="release is-latest" id="v0.1.34" data-version="0.1.34" data-total="40">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.1.34" aria-label="Link to Arro 0.1.34">#</a>
+        <h2><span class="rel-name">Arro</span> 0.1.34</h2>
+        <p class="rel-meta"><time datetime="2026-11-30T13:02:00Z">30 November 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.34">Release page</a></p>
+      </header>
+      <p class="rel-summary">A polish release, made from days of using Arro on a real Spring project. The editor, the debugger, the menus, Git and the database tools got smoother, and many small things that looked off now look right.</p>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor <span class="count">10</span></h3>
+        <ul>
+          <li data-text="the gutter shows every line number, with the run and badge icons to the right of it and breakpoints drawn over the number. a line with an error keeps its number; the problem shows under its text and on the scrollbar.">The gutter shows every line number, with the run and badge icons to the right of it and breakpoints drawn over the number. A line with an error keeps its number; the problem shows under its text and on the scrollbar.</li>
+          <li data-text="the line height and the font metrics follow jetbrains mono 13 with 1.2 spacing. columns stay whole device pixels on displays at 115%, 125% and 150%.">The line height and the font metrics follow JetBrains Mono 13 with 1.2 spacing. Columns stay whole device pixels on displays at 115%, 125% and 150%.</li>
+          <li data-text="a guide marks the block of the caret, and fold markers show only under the pointer and on the caret line.">A guide marks the block of the caret, and fold markers show only under the pointer and on the caret line.</li>
+          <li data-text="code completion highlights the matched letters, shows only the type on the right and keeps overloads together. documentation opens beside the list, with real paragraphs and javadoc sections. members of the type before the dot come first, in bold, ahead of the members of its supertypes. this works for interfaces too, such as a spring data repository.">Code completion highlights the matched letters, shows only the type on the right and keeps overloads together. Documentation opens beside the list, with real paragraphs and javadoc sections. Members of the type before the dot come first, in bold, ahead of the members of its supertypes. This works for interfaces too, such as a Spring Data repository.</li>
+          <li data-text="a paste takes the indent of its block.">A paste takes the indent of its block.</li>
+          <li data-text="the editor's context menu groups its rows into submenus: copy / paste special, go to, refactor with extract and introduce, git, local history and diagrams. rows that do not apply are left out.">The editor's context menu groups its rows into submenus: Copy / Paste Special, Go To, Refactor with Extract and Introduce, Git, Local History and Diagrams. Rows that do not apply are left out.</li>
+          <li data-text="the status bar shows the code element at the caret. breadcrumbs are off by default.">The status bar shows the code element at the caret. Breadcrumbs are off by default.</li>
+          <li data-text="a tab whose file is deleted on disk closes, or keeps your unsaved text under a &quot;deleted&quot; bar.">A tab whose file is deleted on disk closes, or keeps your unsaved text under a &quot;deleted&quot; bar.</li>
+          <li data-text="a jump from problems or another list puts the line in the middle of the editor and unfolds a rendered comment around it.">A jump from Problems or another list puts the line in the middle of the editor and unfolds a rendered comment around it.</li>
+          <li data-text="the spelling check knows the technical words of the intellij open-source dictionaries and of common java frameworks, so init, mvc and mockmvc are no longer typos.">The spelling check knows the technical words of the IntelliJ open-source dictionaries and of common Java frameworks, so <code>init</code>, <code>mvc</code> and <code>MockMvc</code> are no longer typos.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Menus <span class="count">5</span></h3>
+        <ul>
+          <li data-text="the main menu is reorganised. edit has a find submenu. code has folding, move statement and move line, line and block comments, and complete current statement. override and implement methods open the code menu, and copy reference sits in edit.">The main menu is reorganised. Edit has a Find submenu. Code has Folding, Move Statement and Move Line, line and block comments, and Complete Current Statement. Override and Implement Methods open the Code menu, and Copy Reference sits in Edit.</li>
+          <li data-text="the arrow keys open and close submenus. a submenu of a menu that opened to the left goes on to the left.">The arrow keys open and close submenus. A submenu of a menu that opened to the left goes on to the left.</li>
+          <li data-text="the run menu names the selected configuration in run and debug. stop and the stepping commands are disabled while nothing runs or is paused.">The Run menu names the selected configuration in Run and Debug. Stop and the stepping commands are disabled while nothing runs or is paused.</li>
+          <li data-text="the project tree menu has submenus for refactor, open in, local history and git, plus find in files, replace in files, reformat code and optimize imports.">The project tree menu has submenus for Refactor, Open In, Local History and Git, plus Find in Files, Replace in Files, Reformat Code and Optimize Imports.</li>
+          <li data-text="recent files lists the tool windows too. file structure selects the declaration at the caret.">Recent Files lists the tool windows too. File Structure selects the declaration at the caret.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Debugger <span class="count">8</span></h3>
+        <ul>
+          <li data-text="variables read as name = {type@id}, with an icon per role.">Variables read as <code>name = {Type@id}</code>, with an icon per role.</li>
+          <li data-text="boxed numbers, booleans and characters show their value in their own row: ownerid = {integer@56} 1.">Boxed numbers, booleans and characters show their value in their own row: <code>ownerId = {Integer@56} 1</code>.</li>
+          <li data-text="a single scope has no heading.">A single scope has no heading.</li>
+          <li data-text="step over continues past stops of other threads and of deeper calls on the same line.">Step Over continues past stops of other threads and of deeper calls on the same line.</li>
+          <li data-text="frames of hidden and lambda classes fold into the library groups.">Frames of hidden and lambda classes fold into the library groups.</li>
+          <li data-text="a test run under the debugger ends with its summary.">A test run under the debugger ends with its summary.</li>
+          <li data-text="an accepted breakpoint no longer prints an empty line in the program console.">An accepted breakpoint no longer prints an empty line in the program console.</li>
+          <li data-text="on windows, stop asks the program to end, so the shutdown hooks of a spring boot server run instead of a hard kill.">On Windows, Stop asks the program to end, so the shutdown hooks of a Spring Boot server run instead of a hard kill.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Run and tests <span class="count">4</span></h3>
+        <ul>
+          <li data-text="the run window has one closable tab per run, with search and filter on the console row, plus soft-wrap, scroll to the end, clear all and pin tab.">The Run window has one closable tab per run, with search and filter on the Console row, plus Soft-Wrap, Scroll to the End, Clear All and Pin Tab.</li>
+          <li data-text="temporary run configurations are kept in the project state, not in .arro/run.toml, and show with a faded icon.">Temporary run configurations are kept in the project state, not in <code>.arro/run.toml</code>, and show with a faded icon.</li>
+          <li data-text="the tests window has a toolbar of icons, a test results root and durations on the right. nested classes are named with a dot.">The Tests window has a toolbar of icons, a Test Results root and durations on the right. Nested classes are named with a dot.</li>
+          <li data-text="run 'tests in …' runs the tests of a package."><strong>Run 'Tests in …'</strong> runs the tests of a package.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Git <span class="count">4</span></h3>
+        <ul>
+          <li data-text="local changes, the shelf and a new stash tab live in the commit window. shelves and stashes are trees with a diff preview in the colours of the editor.">Local Changes, the Shelf and a new Stash tab live in the Commit window. Shelves and stashes are trees with a diff preview in the colours of the editor.</li>
+          <li data-text="ctrl+alt+a adds the current file to git. the commit window's menus show their shortcuts."><strong>Ctrl+Alt+A</strong> adds the current file to Git. The Commit window's menus show their shortcuts.</li>
+          <li data-text="an edit appears in the changes before it is saved, and drops out when the text matches the committed one again.">An edit appears in the changes before it is saved, and drops out when the text matches the committed one again.</li>
+          <li data-text="in a project outside any repository, the vcs menu and the commit window offer create git repository….">In a project outside any repository, the VCS menu and the Commit window offer <strong>Create Git Repository…</strong>.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Database <span class="count">3</span></h3>
+        <ul>
+          <li data-text="one tree of sources, schemas, tables and columns, with icons. a connected source shows a green dot.">One tree of sources, schemas, tables and columns, with icons. A connected source shows a green dot.</li>
+          <li data-text="every connection attempt answers in the window: a driver notice, a password dialog, the status or the error. a downloaded driver serves every project.">Every connection attempt answers in the window: a driver notice, a password dialog, the status or the error. A downloaded driver serves every project.</li>
+          <li data-text="sql consoles and scripts have a row of execute, stop, transaction mode, history, source and schema above the text. execute works before the source is connected and opens the database window with the result.">SQL consoles and scripts have a row of Execute, Stop, transaction mode, history, source and schema above the text. Execute works before the source is connected and opens the Database window with the result.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Search and windows <span class="count">6</span></h3>
+        <ul>
+          <li data-text="search everywhere with an empty query lists recent files. find action lists the actions you used lately and shows a hint instead of a list of every command.">Search Everywhere with an empty query lists recent files. Find Action lists the actions you used lately and shows a hint instead of a list of every command.</li>
+          <li data-text="project errors names each file once, with its folder and count.">Project Errors names each file once, with its folder and count.</li>
+          <li data-text="the welcome screen has projects and customize, a search of recent projects and project icons. new project and get from vcs open in windows of their own.">The welcome screen has Projects and Customize, a search of recent projects and project icons. New Project and Get from VCS open in windows of their own.</li>
+          <li data-text="settings finds a page by its name, its groups fold, and long pages scroll without rows running into each other. the theme import button keeps the width of its label.">Settings finds a page by its name, its groups fold, and long pages scroll without rows running into each other. The theme Import button keeps the width of its label.</li>
+          <li data-text="tool window stripes are 40 px with 20 px icons, and the icons are rasterized at the display's scale, so they stay sharp at 125% and 150%.">Tool window stripes are 40 px with 20 px icons, and the icons are rasterized at the display's scale, so they stay sharp at 125% and 150%.</li>
+          <li data-text="the intellij new ui icon set is the default.">The IntelliJ New UI icon set is the default.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.33" data-version="0.1.33" data-total="23">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.33" aria-label="Link to Arro 0.1.33">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.33</h2>
-        <p class="rel-meta"><time datetime="2026-11-28T19:13:17Z">28 November 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.33">Release page</a></p>
+        <p class="rel-meta"><time datetime="2026-11-28T19:13:17Z">28 November 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.33">Release page</a></p>
       </header>
       <p class="rel-summary">A release from a day of using Arro the way you would: open a project, write code, run it, test it, debug it, commit it. Everything that got in the way along that path is fixed here.</p>
       <section class="rel-group" data-kind="improved">

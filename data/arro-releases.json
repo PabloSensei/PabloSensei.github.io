@@ -1,63 +1,375 @@
 {
  "repo": "PabloSensei/arro",
- "generatedAt": "2026-11-28T19:13:15.640Z",
+ "generatedAt": "2026-11-30T13:02:05.629Z",
  "latest": {
-  "version": "0.1.33",
-  "tag": "v0.1.33",
-  "date": "2026-11-28T19:13:17Z",
-  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.33",
+  "version": "0.1.34",
+  "tag": "v0.1.34",
+  "date": "2026-11-30T13:02:00Z",
+  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.34",
   "assets": [
    {
-    "name": "arro-0.1.33-windows-x86_64.zip",
+    "name": "arro-0.1.34-windows-x86_64.zip",
     "os": "windows",
     "label": "Windows 11 · x86-64 · zip",
     "order": 0,
-    "size": 89563678,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-windows-x86_64.zip"
+    "size": 90169819,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-windows-x86_64.zip"
    },
    {
-    "name": "arro_0.1.33_amd64.deb",
+    "name": "arro_0.1.34_amd64.deb",
     "os": "linux",
     "label": "Debian, Ubuntu · .deb",
     "order": 1,
-    "size": 87813130,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro_0.1.33_amd64.deb"
+    "size": 88080264,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro_0.1.34_amd64.deb"
    },
    {
-    "name": "arro-0.1.33-1.x86_64.rpm",
+    "name": "arro-0.1.34-1.x86_64.rpm",
     "os": "linux",
     "label": "Fedora, RHEL, openSUSE · .rpm",
     "order": 2,
-    "size": 101162146,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-1.x86_64.rpm"
+    "size": 101670346,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-1.x86_64.rpm"
    },
    {
-    "name": "arro-0.1.33-linux-x86_64.tar.gz",
+    "name": "arro-0.1.34-linux-x86_64.tar.gz",
     "os": "linux",
     "label": "Any glibc 2.35+ distro · tar.gz",
     "order": 3,
-    "size": 101551924,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-linux-x86_64.tar.gz"
+    "size": 102067368,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-linux-x86_64.tar.gz"
    },
    {
-    "name": "arro-0.1.33-macos-aarch64.dmg",
+    "name": "arro-0.1.34-macos-aarch64.dmg",
     "os": "macos",
     "label": "Apple silicon · .dmg",
     "order": 4,
-    "size": 96354329,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-macos-aarch64.dmg"
+    "size": 96963093,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.dmg"
    },
    {
-    "name": "arro-0.1.33-macos-aarch64.zip",
+    "name": "arro-0.1.34-macos-aarch64.zip",
     "os": "macos",
     "label": "Apple silicon · zip",
     "order": 5,
-    "size": 90132424,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.33/arro-0.1.33-macos-aarch64.zip"
+    "size": 90514313,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.zip"
    }
   ]
  },
  "releases": [
+  {
+   "version": "0.1.34",
+   "tag": "v0.1.34",
+   "date": "2026-11-30T13:02:00Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.34",
+   "prerelease": false,
+   "summary": [
+    "A polish release, made from days of using Arro on a real Spring project. The editor, the debugger, the menus, Git and the database tools got smoother, and many small things that looked off now look right."
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "Editor",
+     "items": [
+      {
+       "html": "The gutter shows every line number, with the run and badge icons to the right of it and breakpoints drawn over the number. A line with an error keeps its number; the problem shows under its text and on the scrollbar.",
+       "text": "The gutter shows every line number, with the run and badge icons to the right of it and breakpoints drawn over the number. A line with an error keeps its number; the problem shows under its text and on the scrollbar.",
+       "lead": null
+      },
+      {
+       "html": "The line height and the font metrics follow JetBrains Mono 13 with 1.2 spacing. Columns stay whole device pixels on displays at 115%, 125% and 150%.",
+       "text": "The line height and the font metrics follow JetBrains Mono 13 with 1.2 spacing. Columns stay whole device pixels on displays at 115%, 125% and 150%.",
+       "lead": null
+      },
+      {
+       "html": "A guide marks the block of the caret, and fold markers show only under the pointer and on the caret line.",
+       "text": "A guide marks the block of the caret, and fold markers show only under the pointer and on the caret line.",
+       "lead": null
+      },
+      {
+       "html": "Code completion highlights the matched letters, shows only the type on the right and keeps overloads together. Documentation opens beside the list, with real paragraphs and javadoc sections. Members of the type before the dot come first, in bold, ahead of the members of its supertypes. This works for interfaces too, such as a Spring Data repository.",
+       "text": "Code completion highlights the matched letters, shows only the type on the right and keeps overloads together. Documentation opens beside the list, with real paragraphs and javadoc sections. Members of the type before the dot come first, in bold, ahead of the members of its supertypes. This works for interfaces too, such as a Spring Data repository.",
+       "lead": null
+      },
+      {
+       "html": "A paste takes the indent of its block.",
+       "text": "A paste takes the indent of its block.",
+       "lead": null
+      },
+      {
+       "html": "The editor's context menu groups its rows into submenus: Copy / Paste Special, Go To, Refactor with Extract and Introduce, Git, Local History and Diagrams. Rows that do not apply are left out.",
+       "text": "The editor's context menu groups its rows into submenus: Copy / Paste Special, Go To, Refactor with Extract and Introduce, Git, Local History and Diagrams. Rows that do not apply are left out.",
+       "lead": null
+      },
+      {
+       "html": "The status bar shows the code element at the caret. Breadcrumbs are off by default.",
+       "text": "The status bar shows the code element at the caret. Breadcrumbs are off by default.",
+       "lead": null
+      },
+      {
+       "html": "A tab whose file is deleted on disk closes, or keeps your unsaved text under a &quot;deleted&quot; bar.",
+       "text": "A tab whose file is deleted on disk closes, or keeps your unsaved text under a \"deleted\" bar.",
+       "lead": null
+      },
+      {
+       "html": "A jump from Problems or another list puts the line in the middle of the editor and unfolds a rendered comment around it.",
+       "text": "A jump from Problems or another list puts the line in the middle of the editor and unfolds a rendered comment around it.",
+       "lead": null
+      },
+      {
+       "html": "The spelling check knows the technical words of the IntelliJ open-source dictionaries and of common Java frameworks, so <code>init</code>, <code>mvc</code> and <code>MockMvc</code> are no longer typos.",
+       "text": "The spelling check knows the technical words of the IntelliJ open-source dictionaries and of common Java frameworks, so init, mvc and MockMvc are no longer typos.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Menus",
+     "items": [
+      {
+       "html": "The main menu is reorganised. Edit has a Find submenu. Code has Folding, Move Statement and Move Line, line and block comments, and Complete Current Statement. Override and Implement Methods open the Code menu, and Copy Reference sits in Edit.",
+       "text": "The main menu is reorganised. Edit has a Find submenu. Code has Folding, Move Statement and Move Line, line and block comments, and Complete Current Statement. Override and Implement Methods open the Code menu, and Copy Reference sits in Edit.",
+       "lead": null
+      },
+      {
+       "html": "The arrow keys open and close submenus. A submenu of a menu that opened to the left goes on to the left.",
+       "text": "The arrow keys open and close submenus. A submenu of a menu that opened to the left goes on to the left.",
+       "lead": null
+      },
+      {
+       "html": "The Run menu names the selected configuration in Run and Debug. Stop and the stepping commands are disabled while nothing runs or is paused.",
+       "text": "The Run menu names the selected configuration in Run and Debug. Stop and the stepping commands are disabled while nothing runs or is paused.",
+       "lead": null
+      },
+      {
+       "html": "The project tree menu has submenus for Refactor, Open In, Local History and Git, plus Find in Files, Replace in Files, Reformat Code and Optimize Imports.",
+       "text": "The project tree menu has submenus for Refactor, Open In, Local History and Git, plus Find in Files, Replace in Files, Reformat Code and Optimize Imports.",
+       "lead": null
+      },
+      {
+       "html": "Recent Files lists the tool windows too. File Structure selects the declaration at the caret.",
+       "text": "Recent Files lists the tool windows too. File Structure selects the declaration at the caret.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Debugger",
+     "items": [
+      {
+       "html": "Variables read as <code>name = {Type@id}</code>, with an icon per role.",
+       "text": "Variables read as name = {Type@id}, with an icon per role.",
+       "lead": null
+      },
+      {
+       "html": "Boxed numbers, booleans and characters show their value in their own row: <code>ownerId = {Integer@56} 1</code>.",
+       "text": "Boxed numbers, booleans and characters show their value in their own row: ownerId = {Integer@56} 1.",
+       "lead": null
+      },
+      {
+       "html": "A single scope has no heading.",
+       "text": "A single scope has no heading.",
+       "lead": null
+      },
+      {
+       "html": "Step Over continues past stops of other threads and of deeper calls on the same line.",
+       "text": "Step Over continues past stops of other threads and of deeper calls on the same line.",
+       "lead": null
+      },
+      {
+       "html": "Frames of hidden and lambda classes fold into the library groups.",
+       "text": "Frames of hidden and lambda classes fold into the library groups.",
+       "lead": null
+      },
+      {
+       "html": "A test run under the debugger ends with its summary.",
+       "text": "A test run under the debugger ends with its summary.",
+       "lead": null
+      },
+      {
+       "html": "An accepted breakpoint no longer prints an empty line in the program console.",
+       "text": "An accepted breakpoint no longer prints an empty line in the program console.",
+       "lead": null
+      },
+      {
+       "html": "On Windows, Stop asks the program to end, so the shutdown hooks of a Spring Boot server run instead of a hard kill.",
+       "text": "On Windows, Stop asks the program to end, so the shutdown hooks of a Spring Boot server run instead of a hard kill.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Run and tests",
+     "items": [
+      {
+       "html": "The Run window has one closable tab per run, with search and filter on the Console row, plus Soft-Wrap, Scroll to the End, Clear All and Pin Tab.",
+       "text": "The Run window has one closable tab per run, with search and filter on the Console row, plus Soft-Wrap, Scroll to the End, Clear All and Pin Tab.",
+       "lead": null
+      },
+      {
+       "html": "Temporary run configurations are kept in the project state, not in <code>.arro/run.toml</code>, and show with a faded icon.",
+       "text": "Temporary run configurations are kept in the project state, not in .arro/run.toml, and show with a faded icon.",
+       "lead": null
+      },
+      {
+       "html": "The Tests window has a toolbar of icons, a Test Results root and durations on the right. Nested classes are named with a dot.",
+       "text": "The Tests window has a toolbar of icons, a Test Results root and durations on the right. Nested classes are named with a dot.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Run 'Tests in …'</strong> runs the tests of a package.",
+       "text": "Run 'Tests in …' runs the tests of a package.",
+       "lead": "Run 'Tests in …'"
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Git",
+     "items": [
+      {
+       "html": "Local Changes, the Shelf and a new Stash tab live in the Commit window. Shelves and stashes are trees with a diff preview in the colours of the editor.",
+       "text": "Local Changes, the Shelf and a new Stash tab live in the Commit window. Shelves and stashes are trees with a diff preview in the colours of the editor.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Ctrl+Alt+A</strong> adds the current file to Git. The Commit window's menus show their shortcuts.",
+       "text": "Ctrl+Alt+A adds the current file to Git. The Commit window's menus show their shortcuts.",
+       "lead": "Ctrl+Alt+A"
+      },
+      {
+       "html": "An edit appears in the changes before it is saved, and drops out when the text matches the committed one again.",
+       "text": "An edit appears in the changes before it is saved, and drops out when the text matches the committed one again.",
+       "lead": null
+      },
+      {
+       "html": "In a project outside any repository, the VCS menu and the Commit window offer <strong>Create Git Repository…</strong>.",
+       "text": "In a project outside any repository, the VCS menu and the Commit window offer Create Git Repository….",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Database",
+     "items": [
+      {
+       "html": "One tree of sources, schemas, tables and columns, with icons. A connected source shows a green dot.",
+       "text": "One tree of sources, schemas, tables and columns, with icons. A connected source shows a green dot.",
+       "lead": null
+      },
+      {
+       "html": "Every connection attempt answers in the window: a driver notice, a password dialog, the status or the error. A downloaded driver serves every project.",
+       "text": "Every connection attempt answers in the window: a driver notice, a password dialog, the status or the error. A downloaded driver serves every project.",
+       "lead": null
+      },
+      {
+       "html": "SQL consoles and scripts have a row of Execute, Stop, transaction mode, history, source and schema above the text. Execute works before the source is connected and opens the Database window with the result.",
+       "text": "SQL consoles and scripts have a row of Execute, Stop, transaction mode, history, source and schema above the text. Execute works before the source is connected and opens the Database window with the result.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Search and windows",
+     "items": [
+      {
+       "html": "Search Everywhere with an empty query lists recent files. Find Action lists the actions you used lately and shows a hint instead of a list of every command.",
+       "text": "Search Everywhere with an empty query lists recent files. Find Action lists the actions you used lately and shows a hint instead of a list of every command.",
+       "lead": null
+      },
+      {
+       "html": "Project Errors names each file once, with its folder and count.",
+       "text": "Project Errors names each file once, with its folder and count.",
+       "lead": null
+      },
+      {
+       "html": "The welcome screen has Projects and Customize, a search of recent projects and project icons. New Project and Get from VCS open in windows of their own.",
+       "text": "The welcome screen has Projects and Customize, a search of recent projects and project icons. New Project and Get from VCS open in windows of their own.",
+       "lead": null
+      },
+      {
+       "html": "Settings finds a page by its name, its groups fold, and long pages scroll without rows running into each other. The theme Import button keeps the width of its label.",
+       "text": "Settings finds a page by its name, its groups fold, and long pages scroll without rows running into each other. The theme Import button keeps the width of its label.",
+       "lead": null
+      },
+      {
+       "html": "Tool window stripes are 40 px with 20 px icons, and the icons are rasterized at the display's scale, so they stay sharp at 125% and 150%.",
+       "text": "Tool window stripes are 40 px with 20 px icons, and the icons are rasterized at the display's scale, so they stay sharp at 125% and 150%.",
+       "lead": null
+      },
+      {
+       "html": "The IntelliJ New UI icon set is the default.",
+       "text": "The IntelliJ New UI icon set is the default.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 40,
+    "fixed": 0,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.1.34-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 90169819,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.1.34_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 88080264,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro_0.1.34_amd64.deb"
+    },
+    {
+     "name": "arro-0.1.34-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 101670346,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.1.34-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 102067368,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.1.34-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 96963093,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.1.34-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 90514313,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.zip"
+    }
+   ]
+  },
   {
    "version": "0.1.33",
    "tag": "v0.1.33",
