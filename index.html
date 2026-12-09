@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paweł Januszko · Rust &amp; Java, native desktop tools</title>
-<meta name="description" content="Paweł Januszko, software engineer. Native desktop tools in Rust and Java: Arro, a Java IDE written in Rust; Bowyer, one window for every AI coding agent; Dictate, offline dictation on your own GPU; Tunetop; AI Translator.">
+<meta name="description" content="Paweł Januszko, software engineer. Native desktop tools in Rust and Java: Arro, a Java IDE written in Rust; Arro Data, a native SQL client and database IDE; Bowyer, one window for every AI coding agent; Dictate, offline dictation on your own GPU; Tunetop; AI Translator.">
 <link rel="canonical" href="https://pablosensei.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Paweł Januszko">
@@ -39,6 +39,7 @@
       <nav class="topnav" aria-label="Site">
         <a href="#arro">Projects</a>
         <a href="/arro/">Arro</a>
+        <a href="/arro-data/">Arro Data</a>
         <a href="/bowyer/">Bowyer</a>
         <a href="#about">About</a>
         <a href="https://github.com/PabloSensei">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6.2 5H11v4.8"/></svg></a>
@@ -68,10 +69,30 @@
     <a class="pl" href="/arro/">Arro</a>
     <span class="sub">Java IDE in Rust</span>
     <span class="sub"><a href="https://github.com/PabloSensei/arro/releases/latest">Download <span data-arro-version>0.1.34</span></a></span>
+    <span class="sub"><a href="https://github.com/PabloSensei/arro">GitHub</a></span>
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="bowyer" style="--i:1">
+<figure class="box" data-product="arro-data" style="--i:1">
+  <div class="box-stage">
+    <div class="box-floor" aria-hidden="true"></div>
+    <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Arro Data box. Arrow keys turn it, Enter turns it over.">
+      <div class="face front" aria-hidden="true"><canvas class="art" data-art="arro-data"></canvas><div class="front-type"><div><div class="pname brand">Arro Data</div><div class="ptag">The SQL client, native, in Rust</div></div><div></div><div class="pfor">Windows and&nbsp;Linux</div><span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span></div></div>
+      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">Arro Data</div><ul class="checks"><li>Multi-console SQL &amp; DB picker</li><li>Bottom results &amp; inline grid</li><li>Modal DDL &amp; Query History</li></ul><p class="reqline"><b>Requires</b> Windows 11, Linux · JDK 17+</p><div class="barcode"><svg data-barcode="ARRO-DATA"></svg><span>ARRO DATA 0.1.0</span></div></div></div>
+      <div class="face right spine" aria-hidden="true"><div class="stack"><span class="sname">Arro Data</span><span class="mono">0.1.0</span></div></div>
+      <div class="face left spine" aria-hidden="true"><div class="stack"><span class="sname">Rust · GPUI</span></div></div>
+      <div class="face top" aria-hidden="true"><img src="/assets/img/arro-data/icon-256.png" alt=""></div>
+      <div class="face bottom" aria-hidden="true"></div>
+    </div>
+  </div>
+  <figcaption class="box-caption">
+    <a class="pl" href="/arro-data/">Arro Data</a>
+    <span class="sub">SQL client in Rust</span>
+    <span class="sub"><a href="https://github.com/PabloSensei/arro-data/releases/latest">Download 0.1.0</a></span>
+    <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
+  </figcaption>
+</figure>
+<figure class="box" data-product="bowyer" style="--i:2">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Bowyer box. Arrow keys turn it, Enter turns it over.">
@@ -87,10 +108,11 @@
     <a class="pl" href="/bowyer/">Bowyer</a>
     <span class="sub">AI agents, one window</span>
     <span class="sub"><a href="https://github.com/PabloSensei/bowyer/releases/latest">Download 0.1.22</a></span>
+    <span class="sub"><a href="https://github.com/PabloSensei/bowyer">GitHub</a></span>
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="dictate" style="--i:2">
+<figure class="box" data-product="dictate" style="--i:3">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Dictate box. Arrow keys turn it, Enter turns it over.">
@@ -105,10 +127,12 @@
   <figcaption class="box-caption">
     <a class="pl" href="#dictate">Dictate</a>
     <span class="sub">Offline dictation</span>
+    <span class="sub"><a href="https://github.com/PabloSensei/dictate/releases/latest">Download 0.3.0</a></span>
+    <span class="sub"><a href="https://github.com/PabloSensei/dictate">GitHub</a></span>
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="tunetop" style="--i:3">
+<figure class="box" data-product="tunetop" style="--i:4">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Tunetop box. Arrow keys turn it, Enter turns it over.">
@@ -123,10 +147,12 @@
   <figcaption class="box-caption">
     <a class="pl" href="#tunetop">Tunetop</a>
     <span class="sub">Music widget</span>
+    <span class="sub"><a href="https://github.com/PabloSensei/tunetop/releases/latest">Download 1.3.0</a></span>
+    <span class="sub"><a href="https://github.com/PabloSensei/tunetop">GitHub</a></span>
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="ai-translator" style="--i:4">
+<figure class="box" data-product="ai-translator" style="--i:5">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="AI Translator box. Arrow keys turn it, Enter turns it over.">
@@ -141,6 +167,8 @@
   <figcaption class="box-caption">
     <a class="pl" href="#ai-translator">AI Translator</a>
     <span class="sub">Desktop translator</span>
+    <span class="sub"><a href="https://github.com/PabloSensei/ai-translator/releases/latest">Download 2.0.1</a></span>
+    <span class="sub"><a href="https://github.com/PabloSensei/ai-translator">GitHub</a></span>
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
@@ -173,6 +201,30 @@
       </div>
     </div>
   </section>
+  <section class="spread" data-product="arro-data" id="arro-data" aria-labelledby="arro-data-h">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="spread-id"><img src="/assets/img/arro-data/icon-256.png" width="64" height="64" alt=""><h2 class="brand" id="arro-data-h">Arro Data</h2></div>
+        <p class="kind">Rust · Windows and Linux · GPL-3.0 open source</p>
+        <p class="pitch">A fast, native SQL client and database IDE built with Rust and GPUI. Open straight into your servers, write SQL across multiple consoles, inspect results in a full-width bottom dock, and edit tables in place.</p>
+        <div class="panel"><ul class="checks">
+          <li><span><strong>No project boilerplate.</strong> Opens straight to your data sources, SQL consoles, and data grids without creating a project.</span></li>
+          <li><span><strong>Multi-console &amp; target DB routing.</strong> Switch consoles and target server databases right from the editor bar without reloading the schema tree.</span></li>
+          <li><span><strong>DataGrip-style results &amp; editor.</strong> Full-width bottom dock with instant result filter, JSON Value Viewer, Copy WHERE, and inline cell editing with Transpose &amp; Submit/Revert.</span></li>
+          <li><span><strong>Modal DDL &amp; Query History.</strong> Create, rename and drop databases/schemas/tables, design columns and keys in Modify Table, inspect objects with Quick Documentation (<code>Ctrl+Q</code>), and search disk-backed Query History.</span></li>
+          <li><span><strong>First public preview.</strong> <span class="mono">0.1.0</span> supports PostgreSQL, MySQL, MariaDB, SQLite, H2, Oracle and SQL Server via JDBC, with automatic driver downloads.</span></li>
+        </ul></div>
+        <p class="links"><a class="primary" href="/arro-data/">Open Arro Data <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 3.8 13.2 8 9 12.2"/></svg></a><a href="https://github.com/PabloSensei/arro-data/releases/latest">Download <span class="mono">0.1.0</span></a></p>
+      </div>
+      <div class="side reveal">
+        <figure class="plate"><div class="fit"><img src="/assets/img/arro-data/hero.webp" width="1600" height="1000" alt="Arro Data in the Dark theme: Database Explorer on the left with H2, PostgreSQL and SQLite sources, multi-console SQL editor with target database selector, and bottom query results dock" decoding="async"></div><figcaption><b>Arro Data</b> Explorer tree, multi-console SQL editor, and full-width bottom results dock.</figcaption></figure>
+        <div class="meta-row">
+          <div class="requires"><p class="req-head">System requirements</p><dl><dt>Systems</dt><dd>Windows 11 x86-64 and Linux x86-64 (glibc 2.35+)</dd><dt>Java</dt><dd>JDK 17+ for the bundled JDBC helper</dd></dl></div>
+          <span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="spread" data-product="bowyer" id="bowyer" aria-labelledby="bowyer-h">
     <div class="wrap">
       <div class="reveal">
@@ -189,7 +241,7 @@
         <p class="links"><a class="primary" href="/bowyer/">Open Bowyer <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 3.8 13.2 8 9 12.2"/></svg></a><a href="https://github.com/PabloSensei/bowyer/releases/latest">Download <span class="mono">0.1.22</span></a></p>
       </div>
       <div class="side reveal">
-        <figure class="plate"><div class="fit"><img src="/assets/img/bowyer/hero.webp" width="1600" height="882" alt="Bowyer in the Nightfall theme: agent sessions grouped under the Claude Code session that started them, the conversation, and the context, cost and changed files beside it" decoding="async"></div><figcaption><b>Bowyer</b> Agents folded under their lead, with context and cost beside the chat.</figcaption></figure>
+        <figure class="plate"><div class="fit"><img src="/assets/img/bowyer/hero.webp" width="1600" height="882" alt="Bowyer in the Light theme: agent sessions grouped under the Claude Code session that started them, the conversation, and the context, cost and tokens beside it" decoding="async"></div><figcaption><b>Bowyer</b> Agents folded under their lead, with context and cost beside the chat.</figcaption></figure>
         <div class="meta-row">
           <div class="requires"><p class="req-head">System requirements</p><dl><dt>Systems</dt><dd>Windows 11 x86-64; Linux x86-64 and macOS Apple silicon as previews</dd><dt>Agents</dt><dd>Claude Code, OpenCode, Pi or Antigravity (Codex and DeepSeek Harness untested), installed on their own</dd></dl></div>
           <span class="sticker"><small>Free</small><span class="mono">0.1.22</span></span>
@@ -295,6 +347,7 @@
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/arro/">Arro</a></li>
+        <li><a href="/arro-data/">Arro Data</a></li>
         <li><a href="/arro/changelog/">Arro changelog</a></li>
         <li><a href="/arro/help/">Arro help</a></li>
         <li><a href="/arro/roadmap/">Arro roadmap</a></li>
@@ -306,6 +359,7 @@
       <ul>
         <li><a href="https://github.com/PabloSensei">GitHub</a></li>
         <li><a href="https://github.com/PabloSensei/arro">Arro source</a></li>
+        <li><a href="https://github.com/PabloSensei/arro-data">Arro Data source</a></li>
         <li><a href="https://github.com/PabloSensei/bowyer">Bowyer source</a></li>
         <li><a href="https://github.com/sponsors/PabloSensei">GitHub Sponsors</a></li>
       </ul>

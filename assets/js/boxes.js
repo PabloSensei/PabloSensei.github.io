@@ -68,6 +68,55 @@
       ctx.globalAlpha = 1;
     },
 
+    "arro-data"(ctx, w, h, t) {
+      ctx.fillStyle = "#1f1f23";
+      ctx.fillRect(0, 0, w, h);
+      const r = rng(19);
+      const rowH = Math.max(18, w / 11);
+      for (let y = rowH * 0.5; y < h + rowH; y += rowH) {
+        const speed = 14 + r() * 24;
+        const gap = rowH * (1.7 + r() * 1.4);
+        const off = (t * speed + r() * gap) % gap;
+        for (let x = -gap + off; x < w + gap; x += gap) {
+          const s = rowH * (0.24 + 0.28 * r());
+          ctx.globalAlpha = 0.14 + 0.32 * r();
+          ctx.fillStyle = r() < 0.16 ? "#ffffff" : "#ea580c";
+          dart(ctx, x, y, s);
+        }
+      }
+      ctx.globalAlpha = 1;
+      const corner = !!ctx.canvas.closest(".page-head") && (w < 760 || ctx.canvas.dataset.place === "corner");
+      const big = corner ? Math.min(w * 0.38, h * 0.46) : Math.min(w * 0.56, h * 0.56);
+      const by = corner ? h - big * 0.3 : h * 0.67;
+      const bx = (corner ? w - big * 0.48 : w > h * 1.4 ? w - big * 1.05 : w * 0.46) + Math.sin(t * 1.2) * big * 0.015;
+      ctx.fillStyle = "#ea580c";
+      dart(ctx, bx, by, big * 0.88);
+      // 3-tier white database cylinder matching arro-data.svg
+      const cx = bx + big * 0.62;
+      const rx = big * 0.27;
+      const ry = rx * 0.35;
+      const cyTop = by - big * 0.34;
+      const pulse = 0.88 + 0.12 * Math.sin(t * 2.1);
+      ctx.fillStyle = "#ffffff";
+      ctx.globalAlpha = pulse;
+      ctx.beginPath();
+      ctx.ellipse(cx, cyTop, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fill();
+      const bandH = big * 0.16;
+      const stepY = bandH + ry * 0.9;
+      for (let i = 0; i < 3; i++) {
+        const y0 = cyTop + ry * 0.9 + i * stepY;
+        const y1 = y0 + bandH;
+        ctx.beginPath();
+        ctx.ellipse(cx, y0, rx, ry, 0, 0, Math.PI, false);
+        ctx.lineTo(cx - rx, y1);
+        ctx.ellipse(cx, y1, rx, ry, 0, Math.PI, 0, true);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    },
+
     dictate(ctx, w, h, t) {
       ctx.fillStyle = "#d42f28";
       ctx.fillRect(0, 0, w, h);

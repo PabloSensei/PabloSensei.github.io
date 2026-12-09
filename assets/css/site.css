@@ -453,6 +453,7 @@ p { margin: 0; text-wrap: pretty; }
 .front-type { position: absolute; inset: 0; display: grid; grid-template-rows: auto 1fr auto; padding: calc(var(--w) * 0.075); }
 .front-type .pname { font-size: calc(var(--w) * 0.2); color: var(--fg); text-shadow: 0 2px 0 #00000033; }
 .box[data-product="ai-translator"] .front-type .pname { font-size: calc(var(--w) * 0.155); }
+.box[data-product="arro-data"] .front-type .pname { font-size: calc(var(--w) * 0.145); }
 .box[data-product="tunetop"] .front-type .pname { font-size: calc(var(--w) * 0.17); }
 .box[data-product="bowyer"] .front-type .pname { font-size: calc(var(--w) * 0.155); text-shadow: none; }
 .front-type .ptag { margin-top: calc(var(--w) * 0.03); font-size: calc(var(--w) * 0.058); font-weight: 800; line-height: 1.25; max-width: 14ch; }
@@ -469,6 +470,7 @@ p { margin: 0; text-wrap: pretty; }
 }
 .front-type .sticker { position: absolute; right: calc(var(--w) * 0.05); top: 44%; --size: calc(var(--w) * 0.34); font-size: calc(var(--w) * 0.06); }
 .box[data-product="arro"] .front-type .sticker { top: 21%; right: calc(var(--w) * 0.04); }
+.box[data-product="arro-data"] .front-type .sticker { top: 24%; right: calc(var(--w) * 0.04); }
 .box[data-product="bowyer"] .front-type .sticker { top: 26%; right: calc(var(--w) * 0.04); }
 .spine { display: grid; place-items: center; }
 .spine .stack { display: flex; flex-direction: column; align-items: center; gap: calc(var(--d) * 0.25); writing-mode: vertical-rl; transform: rotate(180deg); }
@@ -559,7 +561,7 @@ p { margin: 0; text-wrap: pretty; }
 .shelf {
   /* boxes are sized from the screen, so they fill the first view on any monitor */
   --wa: clamp(220px, min(18vw, 47vh), 400px);
-  --rail-h: 158px;
+  --rail-h: 180px;
   --rail: #1b1d22;
   --rail-top: #42464f;
   align-self: end;
@@ -675,6 +677,8 @@ p { margin: 0; text-wrap: pretty; }
 .spread .links a:hover { background: var(--on); color: var(--c); transform: translateY(-2px); }
 .spread .links a.primary { background: var(--on); color: var(--c); }
 .spread[data-product="arro"] .links a.primary { background: var(--arro); border-color: var(--arro); color: #141518; }
+.spread[data-product="arro-data"] { --c: var(--arro-box); --on: #ffffff; }
+.spread[data-product="arro-data"] .links a.primary { background: var(--arro); border-color: var(--arro); color: #141518; }
 .spread .links svg { width: 16px; height: 16px; }
 .spread .side { display: grid; gap: 16px; }
 .spread .plate { border-color: #141518; background: #ffffff; }
