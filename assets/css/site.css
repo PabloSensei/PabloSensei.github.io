@@ -559,8 +559,8 @@ p { margin: 0; text-wrap: pretty; }
 .masthead .tagline em { font-style: normal; font-weight: 500; color: var(--ink-2); }
 
 .shelf {
-  /* boxes are sized from the screen, so they fill the first view on any monitor */
-  --wa: clamp(220px, min(18vw, 47vh), 400px);
+  /* boxes are sized from the screen, so all six fit in the first view */
+  --wa: clamp(160px, min(14vw, 39vh), 280px);
   --rail-h: 180px;
   --rail: #1b1d22;
   --rail-top: #42464f;
@@ -582,7 +582,7 @@ p { margin: 0; text-wrap: pretty; }
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  gap: clamp(18px, 2.8vw, 64px);
+  gap: clamp(14px, 2vw, 40px);
   width: max-content;
   min-width: 100%;
   padding: 26px var(--gutter) 0;
