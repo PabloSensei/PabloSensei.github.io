@@ -117,6 +117,53 @@
       ctx.globalAlpha = 1;
     },
 
+    "arro-jls"(ctx, w, h, t) {
+      ctx.fillStyle = "#1f1f23";
+      ctx.fillRect(0, 0, w, h);
+      // lines of code scrolling up: short bars, now and then an orange one
+      const r = rng(31);
+      const rowH = Math.max(12, w / 16);
+      const rows = Math.ceil(h / rowH) + 2;
+      const shift = (t * rowH * 0.5) % (rows * rowH);
+      for (let i = 0; i < rows; i++) {
+        const y = ((i * rowH - shift + rows * rowH) % (rows * rowH)) - rowH;
+        let x = w * 0.07 + Math.floor(r() * 4) * w * 0.07;
+        for (let k = 0; k < 3; k++) {
+          const len = w * (0.06 + 0.2 * r());
+          ctx.globalAlpha = 0.1 + 0.16 * r();
+          ctx.fillStyle = r() < 0.22 ? "#ea580c" : "#ffffff";
+          ctx.beginPath();
+          ctx.roundRect(x, y, len, rowH * 0.36, rowH * 0.18);
+          ctx.fill();
+          x += len + w * 0.035;
+        }
+      }
+      ctx.globalAlpha = 1;
+      // the braces and the dart of the logo
+      const wide = w > h * 1.4;
+      const s = wide ? h * 0.7 : w * 0.8;
+      const cx = wide ? w - s * 0.8 : w * 0.5;
+      const cy = wide ? h * 0.5 : h * 0.66;
+      ctx.strokeStyle = "#ffffff";
+      ctx.lineWidth = s * 0.075;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      for (const side of [-1, 1]) {
+        const px = (v) => cx + side * v * s;
+        ctx.beginPath();
+        ctx.moveTo(px(0.25), cy - 0.36 * s);
+        ctx.bezierCurveTo(px(0.35), cy - 0.36 * s, px(0.36), cy - 0.3 * s, px(0.36), cy - 0.22 * s);
+        ctx.lineTo(px(0.36), cy - 0.11 * s);
+        ctx.bezierCurveTo(px(0.36), cy - 0.04 * s, px(0.39), cy, px(0.445), cy);
+        ctx.bezierCurveTo(px(0.39), cy, px(0.36), cy + 0.04 * s, px(0.36), cy + 0.11 * s);
+        ctx.lineTo(px(0.36), cy + 0.22 * s);
+        ctx.bezierCurveTo(px(0.36), cy + 0.3 * s, px(0.35), cy + 0.36 * s, px(0.25), cy + 0.36 * s);
+        ctx.stroke();
+      }
+      ctx.fillStyle = "#ea580c";
+      dart(ctx, cx + s * (0.03 + 0.012 * Math.sin(t * 1.6)), cy, s * 0.38);
+    },
+
     dictate(ctx, w, h, t) {
       ctx.fillStyle = "#d42f28";
       ctx.fillRect(0, 0, w, h);

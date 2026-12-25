@@ -51,6 +51,7 @@ Then open <http://localhost:8000>.
 |---|---|
 | `index.html` | Home: the shelf of project boxes, one opened box per project, about |
 | `arro/index.html` | Arro overview, features, status, downloads |
+| `arro-jls/index.html` | arro-jls overview, benchmarks, status, install |
 | `arro/changelog/index.html` | Changelog, filled by the script; changes per release as bars, search and filters |
 | `arro/help/index.html` | Install per system, first steps, features, shortcuts, limitations |
 | `arro/roadmap/index.html` | In progress, next, later |

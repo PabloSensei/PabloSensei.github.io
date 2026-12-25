@@ -1,0 +1,7 @@
+<!-- arro-jls logo, own drawing: the dart of Arro between two braces on a dark square. -->
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="58" fill="#1F1F23"/>
+<path d="M74 52C54 52 52 64 52 80V104C52 118 46 128 34 128C46 128 52 138 52 152V176C52 192 54 204 74 204" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182 52C202 52 204 64 204 80V104C204 118 210 128 222 128C210 128 204 138 204 152V176C204 192 202 204 182 204" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M96 84L176 128L96 172L118 128Z" fill="#EA580C" stroke="#EA580C" stroke-width="7" stroke-linejoin="round"/>
+</svg>

@@ -454,6 +454,7 @@ p { margin: 0; text-wrap: pretty; }
 .front-type .pname { font-size: calc(var(--w) * 0.2); color: var(--fg); text-shadow: 0 2px 0 #00000033; }
 .box[data-product="ai-translator"] .front-type .pname { font-size: calc(var(--w) * 0.155); }
 .box[data-product="arro-data"] .front-type .pname { font-size: calc(var(--w) * 0.145); }
+.box[data-product="arro-jls"] .front-type .pname { font-size: calc(var(--w) * 0.17); }
 .box[data-product="tunetop"] .front-type .pname { font-size: calc(var(--w) * 0.17); }
 .box[data-product="bowyer"] .front-type .pname { font-size: calc(var(--w) * 0.155); text-shadow: none; }
 .front-type .ptag { margin-top: calc(var(--w) * 0.03); font-size: calc(var(--w) * 0.058); font-weight: 800; line-height: 1.25; max-width: 14ch; }
@@ -471,6 +472,7 @@ p { margin: 0; text-wrap: pretty; }
 .front-type .sticker { position: absolute; right: calc(var(--w) * 0.05); top: 44%; --size: calc(var(--w) * 0.34); font-size: calc(var(--w) * 0.06); }
 .box[data-product="arro"] .front-type .sticker { top: 21%; right: calc(var(--w) * 0.04); }
 .box[data-product="arro-data"] .front-type .sticker { top: 24%; right: calc(var(--w) * 0.04); }
+.box[data-product="arro-jls"] .front-type .sticker { top: 27%; right: calc(var(--w) * 0.04); }
 .box[data-product="bowyer"] .front-type .sticker { top: 26%; right: calc(var(--w) * 0.04); }
 .spine { display: grid; place-items: center; }
 .spine .stack { display: flex; flex-direction: column; align-items: center; gap: calc(var(--d) * 0.25); writing-mode: vertical-rl; transform: rotate(180deg); }
@@ -560,8 +562,8 @@ p { margin: 0; text-wrap: pretty; }
 .masthead .tagline em { font-style: normal; font-weight: 500; color: var(--ink-2); }
 
 .shelf {
-  /* boxes are sized from the screen, so all six fit in the first view */
-  --wa: clamp(160px, min(14vw, 39vh), 280px);
+  /* boxes are sized from the screen, so all seven fit in the first view */
+  --wa: clamp(150px, min(12.6vw, 39vh), 280px);
   --rail-h: 180px;
   --rail: #1b1d22;
   --rail-top: #42464f;
@@ -583,7 +585,7 @@ p { margin: 0; text-wrap: pretty; }
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  gap: clamp(14px, 2vw, 40px);
+  gap: clamp(10px, 1.2vw, 32px);
   width: max-content;
   min-width: 100%;
   padding: 26px var(--gutter) 0;
@@ -714,6 +716,8 @@ p { margin: 0; text-wrap: pretty; }
 .spread[data-product="arro"] .links a.primary { background: var(--arro); border-color: var(--arro); color: #141518; }
 .spread[data-product="arro-data"] { --c: var(--arro-box); --on: #ffffff; }
 .spread[data-product="arro-data"] .links a.primary { background: var(--arro); border-color: var(--arro); color: #141518; }
+.spread[data-product="arro-jls"] { --c: var(--arro-box); --on: #ffffff; }
+.spread[data-product="arro-jls"] .links a.primary { background: var(--arro); border-color: var(--arro); color: #141518; }
 .spread .links svg { width: 16px; height: 16px; }
 .spread .side { display: grid; gap: 16px; }
 .spread .plate { border-color: #141518; background: #ffffff; }
@@ -784,6 +788,7 @@ p { margin: 0; text-wrap: pretty; }
 }
 .arro-hero .wrap > * { min-width: 0; }
 .arro-hero h1 { font-size: clamp(4rem, 12vw, 9rem); }
+.arro-hero h1.long { font-size: clamp(3rem, 8.4vw, 7rem); white-space: nowrap; }
 .arro-hero .lede { margin-top: 18px; color: var(--ink); font-size: clamp(1.25rem, 2.1vw, 1.7rem); line-height: 1.35; font-weight: 600; max-width: 30ch; }
 .arro-hero .lede span { color: var(--ink-2); font-weight: 500; }
 .dl-cta { margin-top: 28px; display: grid; gap: 12px; justify-items: start; }
@@ -894,6 +899,8 @@ p { margin: 0; text-wrap: pretty; }
 .status th, .status td { text-align: left; padding: 12px 20px; border-top: 1px solid var(--rule); vertical-align: top; }
 .status th { font-weight: 600; }
 .status td { white-space: nowrap; width: 1%; }
+.status .bench td, .status .bench thead th { text-align: right; }
+.status .bench thead th { white-space: nowrap; }
 .state { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 0.88rem; }
 .state i { width: 14px; height: 14px; border-radius: 3px; border: 2px solid var(--ink); }
 .state.open i { background: var(--ink); }
@@ -905,6 +912,9 @@ p { margin: 0; text-wrap: pretty; }
   .status th, .status td { padding: 10px 14px; display: block; width: auto; border-top: 0; }
   .status tr { display: block; border-top: 1px solid var(--rule); padding: 6px 0; }
   .status td { padding-top: 0; }
+  .status .bench tr { display: table-row; }
+  .status .bench th, .status .bench td { display: table-cell; padding: 10px 8px; border-top: 1px solid var(--rule); }
+  .status .bench thead th { white-space: normal; }
 }
 
 /* the download coupon */

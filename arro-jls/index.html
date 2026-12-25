@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arro-jls · a native Java language server in Rust, no JVM</title>
+<meta name="description" content="arro-jls is a fast, native, open-source Java language server written in Rust. Completion, navigation, diagnostics, quick fixes and refactoring over LSP, for Maven and Gradle projects, without a JVM.">
+<link rel="canonical" href="https://pablosensei.github.io/arro-jls/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paweł Januszko">
+<meta property="og:title" content="arro-jls · a native Java language server in Rust, no JVM">
+<meta property="og:description" content="arro-jls is a fast, native, open-source Java language server written in Rust. Completion, navigation, diagnostics, quick fixes and refactoring over LSP, for Maven and Gradle projects, without a JVM.">
+<meta property="og:url" content="https://pablosensei.github.io/arro-jls/">
+<meta property="og:image" content="https://pablosensei.github.io/assets/img/arro-jls/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f4f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0f14" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/img/arro-jls/arro-jls.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/arro-jls/icon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.className=d.className.replace("no-js","js")+(document.visibilityState==="visible"?" motion":"");try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t)}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"arro-jls","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, Linux, macOS","description":"A fast, native Java language server written in Rust, without a JVM.","url":"https://pablosensei.github.io/arro-jls/","downloadUrl":"https://github.com/PabloSensei/arro-jls/releases/latest","author":{"@type":"Person","name":"Paweł Januszko","url":"https://pablosensei.github.io/"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script src="/assets/js/boxes.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar sticky">
+  <div class="wrap">
+    <a class="mark" href="/"><i aria-hidden="true"></i>Paweł Januszko</a>
+    <nav class="topnav" aria-label="arro-jls">
+      <a class="flap-arro" href="/arro-jls/" aria-current="page">arro-jls</a>
+      <a href="#features">Features</a>
+      <a href="#benchmarks">Benchmarks</a>
+      <a href="#install">Install</a>
+      <a href="https://github.com/PabloSensei/arro-jls">Source <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6.2 5H11v4.8"/></svg></a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colours"></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="arro-hero" aria-labelledby="arro-jls-h">
+    <div class="wrap">
+      <div>
+        <h1 class="brand long" id="arro-jls-h">arro-jls</h1>
+        <p class="lede">A fast, native Java language server written in Rust. <span>Completion, navigation, diagnostics and refactoring for any editor that speaks LSP, without a JVM.</span></p>
+        <div class="dl-cta">
+          <a class="btn btn--arro" href="https://github.com/PabloSensei/arro-jls/releases/latest">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.4 7 8 10.6 11.6 7M2.8 13.6h10.4"/></svg>
+            <span>Download</span>
+          </a>
+          <p class="meta">Free · version <span class="mono">0.1.0</span> · <a href="#install">Install</a> · <a href="https://github.com/PabloSensei/arro-jls">Source on GitHub</a></p>
+        </div>
+        <p class="edition"><strong>Early preview.</strong> Built for <a href="/arro/">Arro</a>, the native Java IDE, and usable from any LSP client. Bug reports are very welcome.</p>
+      </div>
+<figure class="box" data-product="arro-jls" style="--i:0">
+  <div class="box-stage">
+    <div class="box-floor" aria-hidden="true"></div>
+    <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="arro-jls box. Arrow keys turn it, Enter turns it over.">
+      <div class="face front" aria-hidden="true"><canvas class="art" data-art="arro-jls"></canvas><div class="front-type"><div><div class="pname brand">arro-jls</div><div class="ptag">The Java language server, no JVM</div></div><div></div><div class="pfor">For Windows, Linux and&nbsp;macOS</div><span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span></div></div>
+      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">arro-jls</div><ul class="checks"><li>Completion and navigation</li><li>Diagnostics, quick fixes</li><li>Rename, extract, inline</li></ul><p class="reqline"><b>Requires</b> Windows, Linux or macOS · an editor with LSP</p><div class="barcode"><svg data-barcode="ARRO-JLS"></svg><span>ARRO-JLS 0.1.0</span></div></div></div>
+      <div class="face right spine" aria-hidden="true"><div class="stack"><span class="sname">arro-jls</span><span class="mono">0.1.0</span></div></div>
+      <div class="face left spine" aria-hidden="true"><div class="stack"><span class="sname">Rust · LSP</span></div></div>
+      <div class="face top" aria-hidden="true"><img src="/assets/img/arro-jls/icon-256.png" alt=""></div>
+      <div class="face bottom" aria-hidden="true"></div>
+    </div>
+  </div>
+  <figcaption class="box-caption">
+    <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
+  </figcaption>
+</figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="shot-wrap">
+      <figure class="plate reveal">
+        <div class="shot">
+          <img src="/assets/img/arro-jls/hero.webp" width="1600" height="900" alt="Arro in the Dark theme running on arro-jls: completion after owner.getPets().stream() in Spring PetClinic lists the methods of Stream" fetchpriority="high">
+        </div>
+        <figcaption><b>Completion</b> The type is followed through a call chain. Shown in a development build of Arro.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="section wrap" aria-labelledby="why-h">
+    <h2 class="h-section reveal" id="why-h" style="margin-bottom:20px">Why arro-jls</h2>
+    <ul class="claims reveal">
+      <li><h3 class="brand">No JVM</h3><p>One executable of about 2 MB. It reads class files, jars and the JDK image itself.</p></li>
+      <li><h3 class="brand">Light</h3><p>About 40 MB of memory on a generated project of 100,000 lines.</p></li>
+      <li><h3 class="brand">Quick</h3><p>Hover, definition and completion answer within a few milliseconds.</p></li>
+      <li><h3 class="brand">Safe</h3><p>It runs no build script or wrapper, starts no other process and never uses the network.</p></li>
+      <li><h3 class="brand">Quiet when unsure</h3><p>A check that cannot be certain stays silent instead of marking correct code as an error.</p></li>
+      <li><h3 class="brand">Open source</h3><p>Plain Rust under the GPL, with four direct dependencies.</p></li>
+    </ul>
+  </section>
+
+  <section class="section wrap" id="features" aria-labelledby="features-h">
+    <div class="section-head reveal">
+      <h2 class="h-section" id="features-h">What it does</h2>
+      <p>The everyday part of Java editing, for Maven, Gradle and plain projects with sources up to Java 25.</p>
+    </div>
+    <div class="groups reveal">
+      <section>
+        <h3>Write</h3>
+        <p>Completion for members, types, imports and methods to override, with types inferred through <code>var</code>, generics and lambdas. Javadoc on hover, signature help, inlay hints and formatting.</p>
+      </section>
+      <section>
+        <h3>Navigate</h3>
+        <p>Definition, implementations and references across the project, call and type hierarchies, symbols and code lenses. Definition opens the JDK and libraries when their sources are on disk.</p>
+      </section>
+      <section>
+        <h3>Fix and refactor</h3>
+        <p>Unresolved names, wrong types, missing returns and unhandled exceptions with quick fixes. Rename across files, extract and inline, organize imports, and generated constructors, accessors, <code>equals</code> and <code>toString</code>.</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="section wrap" id="benchmarks" aria-labelledby="bench-h">
+    <div class="status reveal">
+      <header>
+        <h2 id="bench-h">Benchmarks</h2>
+        <p>100,000 generated lines, one LSP client, medians of one run on Windows 11</p>
+      </header>
+      <table class="bench">
+        <thead><tr><th scope="col"><span class="visually-hidden">Measure</span></th><th scope="col">arro-jls 0.1.0</th><th scope="col">Eclipse JDT LS 1.63</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Memory after indexing and queries</th><td class="mono"><strong>40 MB</strong></td><td class="mono">868 MB</td></tr>
+          <tr><th scope="row">First project-wide symbol search</th><td class="mono"><strong>115 ms</strong></td><td class="mono">1,767 ms</td></tr>
+          <tr><th scope="row">Hover</th><td class="mono"><strong>0.06 ms</strong></td><td class="mono">3.6 ms</td></tr>
+          <tr><th scope="row">Go to definition</th><td class="mono"><strong>0.05 ms</strong></td><td class="mono">2.9 ms</td></tr>
+          <tr><th scope="row">Completion</th><td class="mono"><strong>0.8 ms</strong></td><td class="mono">17 ms</td></tr>
+          <tr><th scope="row">Find references</th><td class="mono"><strong>2.5 ms</strong></td><td class="mono">149 ms</td></tr>
+          <tr><th scope="row">Edit to fresh diagnostics</th><td class="mono"><strong>0.3 ms</strong></td><td class="mono">465 ms</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="reveal" style="margin-top:18px;max-width:70ch">This is the cost of a request, not equal features: Eclipse JDT LS contains a full Java compiler, while arro-jls does less work and finds fewer problems.</p>
+  </section>
+
+  <section class="section wrap" aria-labelledby="status-h">
+    <div class="status reveal">
+      <header>
+        <h2 id="status-h">What works in 0.1.0</h2>
+        <p>It is not a compiler: keep running your build</p>
+      </header>
+      <table>
+        <caption class="visually-hidden">State of each area of arro-jls</caption>
+        <tbody>
+          <tr><th scope="row">Hover, definition, references, symbols, hierarchies</th><td><span class="state open"><i></i>Works</span></td></tr>
+          <tr><th scope="row">Completion, signature help, inlay hints</th><td><span class="state open"><i></i>Works</span></td></tr>
+          <tr><th scope="row">Rename, extract, inline, generate, organize imports</th><td><span class="state open"><i></i>Works</span></td></tr>
+          <tr><th scope="row">Diagnostics and quick fixes</th><td><span class="state preview"><i></i>Growing</span></td></tr>
+          <tr><th scope="row">Maven and Gradle projects, read without running the build</th><td><span class="state preview"><i></i>Preview</span></td></tr>
+          <tr><th scope="row">Completion on call chains and <code>var</code> while the file has a syntax error</th><td><span class="state planned"><i></i>Not yet</span></td></tr>
+          <tr><th scope="row">Lombok and other annotation processors</th><td><span class="state planned"><i></i>Not yet</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section wrap" id="install" aria-labelledby="install-h">
+    <div class="two-col">
+      <div class="prose reveal">
+        <h2 class="h-section" id="install-h" style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Install</h2>
+        <p>Download the archive for Windows, Linux or macOS from the <a href="https://github.com/PabloSensei/arro-jls/releases/latest">release page</a>, unpack it and put <code>arro-jls</code> on your <code>PATH</code>. It speaks LSP over standard input and output and takes no arguments.</p>
+        <p>Build your project once with Maven or Gradle first: arro-jls downloads nothing and finds libraries only in the local caches. The setup for Neovim and Helix is in the <a href="https://github.com/PabloSensei/arro-jls#editor-setup">README</a>.</p>
+      </div>
+      <div class="prose reveal">
+        <h2 class="label" style="margin-top:12px">Licence and support</h2>
+        <p>Free software under the <a href="https://github.com/PabloSensei/arro-jls/blob/main/LICENSE">GNU General Public License, version 3 or later</a>. If it saves you time, you can support it through <a href="https://github.com/sponsors/PabloSensei">GitHub Sponsors</a>.</p>
+        <p>Found a problem? <a href="https://github.com/PabloSensei/arro-jls/issues/new">Open an issue</a>. <a href="https://github.com/PabloSensei/arro-jls">Source on GitHub</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Paweł Januszko</h2>
+      <div class="barcode"><svg data-barcode="PABLOSENSEI" aria-hidden="true"></svg><span>Rust &amp; Java · native desktop tools</span></div>
+      <small>© 2026 Paweł Januszko. Box art is drawn by your browser. Set in Archivo and JetBrains Mono.</small>
+    </div>
+    <div>
+      <h2>Pages</h2>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/arro/">Arro</a></li>
+        <li><a href="/arro-data/">Arro Data</a></li>
+        <li><a href="/arro-jls/">arro-jls</a></li>
+        <li><a href="/bowyer/">Bowyer</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Elsewhere</h2>
+      <ul>
+        <li><a href="https://github.com/PabloSensei">GitHub</a></li>
+        <li><a href="https://github.com/PabloSensei/arro">Arro source</a></li>
+        <li><a href="https://github.com/PabloSensei/arro-data">Arro Data source</a></li>
+        <li><a href="https://github.com/PabloSensei/arro-jls">arro-jls source</a></li>
+        <li><a href="https://github.com/PabloSensei/bowyer">Bowyer source</a></li>
+        <li><a href="https://github.com/sponsors/PabloSensei">GitHub Sponsors</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

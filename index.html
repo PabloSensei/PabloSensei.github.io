@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paweł Januszko · Rust &amp; Java, native desktop tools</title>
-<meta name="description" content="Paweł Januszko, software engineer. Native desktop tools in Rust and Java: Arro, a Java IDE written in Rust; Arro Data, a native SQL client and database IDE; Bowyer, one window for every AI coding agent; Dictate, offline dictation on your own GPU; Tunetop; AI Translator.">
+<meta name="description" content="Paweł Januszko, software engineer. Native desktop tools in Rust and Java: Arro, a Java IDE written in Rust; Arro Data, a native SQL client and database IDE; arro-jls, a Java language server without a JVM; Bowyer, one window for every AI coding agent; Dictate, offline dictation on your own GPU; Tunetop; AI Translator.">
 <link rel="canonical" href="https://pablosensei.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Paweł Januszko">
@@ -40,6 +40,7 @@
         <a href="#arro">Projects</a>
         <a href="/arro/">Arro</a>
         <a href="/arro-data/">Arro Data</a>
+        <a href="/arro-jls/">arro-jls</a>
         <a href="/bowyer/">Bowyer</a>
         <a href="#about">About</a>
         <a href="https://github.com/PabloSensei">GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6.2 5H11v4.8"/></svg></a>
@@ -93,7 +94,27 @@
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="bowyer" style="--i:2">
+<figure class="box" data-product="arro-jls" style="--i:2">
+  <div class="box-stage">
+    <div class="box-floor" aria-hidden="true"></div>
+    <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="arro-jls box. Arrow keys turn it, Enter turns it over.">
+      <div class="face front" aria-hidden="true"><canvas class="art" data-art="arro-jls"></canvas><div class="front-type"><div><div class="pname brand">arro-jls</div><div class="ptag">The Java language server, no JVM</div></div><div></div><div class="pfor">For Windows, Linux and&nbsp;macOS</div><span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span></div></div>
+      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">arro-jls</div><ul class="checks"><li>Completion and navigation</li><li>Diagnostics, quick fixes</li><li>Rename, extract, inline</li></ul><p class="reqline"><b>Requires</b> Windows, Linux or macOS · an editor with LSP</p><div class="barcode"><svg data-barcode="ARRO-JLS"></svg><span>ARRO-JLS 0.1.0</span></div></div></div>
+      <div class="face right spine" aria-hidden="true"><div class="stack"><span class="sname">arro-jls</span><span class="mono">0.1.0</span></div></div>
+      <div class="face left spine" aria-hidden="true"><div class="stack"><span class="sname">Rust · LSP</span></div></div>
+      <div class="face top" aria-hidden="true"><img src="/assets/img/arro-jls/icon-256.png" alt=""></div>
+      <div class="face bottom" aria-hidden="true"></div>
+    </div>
+  </div>
+  <figcaption class="box-caption">
+    <a class="pl" href="/arro-jls/">arro-jls</a>
+    <span class="sub">Java language server</span>
+    <span class="sub"><a href="https://github.com/PabloSensei/arro-jls/releases/latest">Download 0.1.0</a></span>
+    <span class="sub"><a href="https://github.com/PabloSensei/arro-jls">GitHub</a></span>
+    <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
+  </figcaption>
+</figure>
+<figure class="box" data-product="bowyer" style="--i:3">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Bowyer box. Arrow keys turn it, Enter turns it over.">
@@ -113,7 +134,7 @@
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="dictate" style="--i:3">
+<figure class="box" data-product="dictate" style="--i:4">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Dictate box. Arrow keys turn it, Enter turns it over.">
@@ -133,7 +154,7 @@
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="tunetop" style="--i:4">
+<figure class="box" data-product="tunetop" style="--i:5">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Tunetop box. Arrow keys turn it, Enter turns it over.">
@@ -153,7 +174,7 @@
     <button class="turn-btn" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13 2.5v3h-3"/></svg> Turn over</button>
   </figcaption>
 </figure>
-<figure class="box" data-product="ai-translator" style="--i:5">
+<figure class="box" data-product="ai-translator" style="--i:6">
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="AI Translator box. Arrow keys turn it, Enter turns it over.">
@@ -221,6 +242,29 @@
         <figure class="plate"><div class="fit"><img src="/assets/img/arro-data/hero.webp" width="1600" height="1000" alt="Arro Data in the Dark theme: Database Explorer on the left with H2, PostgreSQL and SQLite sources, multi-console SQL editor with target database selector, and bottom query results dock" decoding="async"></div><figcaption><b>Arro Data</b> Explorer tree, multi-console SQL editor, and full-width bottom results dock.</figcaption></figure>
         <div class="meta-row">
           <div class="requires"><p class="req-head">System requirements</p><dl><dt>Systems</dt><dd>Windows 11 x86-64 and Linux x86-64 (glibc 2.35+)</dd><dt>Java</dt><dd>JDK 17+ for the bundled JDBC helper</dd></dl></div>
+          <span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="spread" data-product="arro-jls" id="arro-jls" aria-labelledby="arro-jls-h">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="spread-id"><img src="/assets/img/arro-jls/icon-256.png" width="64" height="64" alt=""><h2 class="brand" id="arro-jls-h">arro-jls</h2></div>
+        <p class="kind">Rust · Windows, Linux and macOS · GPL-3.0 open source</p>
+        <p class="pitch">A fast, native Java language server written in Rust. Completion, navigation, diagnostics and refactoring for any editor that speaks LSP, without a JVM.</p>
+        <div class="panel"><ul class="checks">
+          <li><span><strong>Light.</strong> About 40 MB of memory on a generated project of 100,000 lines, where Eclipse JDT LS takes about 870 MB.</span></li>
+          <li><span><strong>One small program.</strong> About 2 MB. It reads class files, jars and the JDK image itself.</span></li>
+          <li><span><strong>Safe with code you just cloned.</strong> It runs no build script, starts no other process and never uses the network.</span></li>
+          <li><span><strong>Early preview.</strong> It is not a compiler and finds fewer errors than one; a check that is unsure stays silent.</span></li>
+        </ul></div>
+        <p class="links"><a class="primary" href="/arro-jls/">Open arro-jls <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 3.8 13.2 8 9 12.2"/></svg></a><a href="https://github.com/PabloSensei/arro-jls/releases/latest">Download <span class="mono">0.1.0</span></a></p>
+      </div>
+      <div class="side reveal">
+        <figure class="plate"><div class="fit"><img src="/assets/img/arro-jls/hero.webp" width="1600" height="900" alt="Arro running on arro-jls: completion after owner.getPets().stream() lists the methods of Stream" decoding="async"></div><figcaption><b>arro-jls</b> Completion through a call chain, shown in Arro.</figcaption></figure>
+        <div class="meta-row">
+          <div class="requires"><p class="req-head">System requirements</p><dl><dt>Systems</dt><dd>Windows and Linux x86-64, macOS on Apple silicon and Intel</dd><dt>Java</dt><dd>No JVM; an installed JDK is read for its full API</dd></dl></div>
           <span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span>
         </div>
       </div>
@@ -349,6 +393,7 @@
         <li><a href="/">Home</a></li>
         <li><a href="/arro/">Arro</a></li>
         <li><a href="/arro-data/">Arro Data</a></li>
+        <li><a href="/arro-jls/">arro-jls</a></li>
         <li><a href="/arro/changelog/">Arro changelog</a></li>
         <li><a href="/arro/help/">Arro help</a></li>
         <li><a href="/arro/roadmap/">Arro roadmap</a></li>
@@ -361,6 +406,7 @@
         <li><a href="https://github.com/PabloSensei">GitHub</a></li>
         <li><a href="https://github.com/PabloSensei/arro">Arro source</a></li>
         <li><a href="https://github.com/PabloSensei/arro-data">Arro Data source</a></li>
+        <li><a href="https://github.com/PabloSensei/arro-jls">arro-jls source</a></li>
         <li><a href="https://github.com/PabloSensei/bowyer">Bowyer source</a></li>
         <li><a href="https://github.com/sponsors/PabloSensei">GitHub Sponsors</a></li>
       </ul>
