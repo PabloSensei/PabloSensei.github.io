@@ -81,9 +81,9 @@
     <div class="shot-wrap">
       <figure class="plate reveal">
         <div class="shot">
-          <img src="/assets/img/arro-jls/hero.webp" width="1600" height="900" alt="Arro in the Dark theme running on arro-jls: completion after owner.getPets().stream() in Spring PetClinic lists the methods of Stream" fetchpriority="high">
+          <img src="/assets/img/arro-jls/hero.webp" width="1600" height="900" alt="Arro in the Dark theme running on arro-jls: completion inside an unfinished lambda in Spring PetClinic lists the methods of Pet" fetchpriority="high">
         </div>
-        <figcaption><b>Completion</b> The type is followed through a call chain. Shown in a development build of Arro.</figcaption>
+        <figcaption><b>Completion</b> The type is followed into an unfinished lambda. Shown in a development build of Arro.</figcaption>
       </figure>
     </div>
   </div>
@@ -91,11 +91,11 @@
   <section class="section wrap" aria-labelledby="why-h">
     <h2 class="h-section reveal" id="why-h" style="margin-bottom:20px">Why arro-jls</h2>
     <ul class="claims reveal">
-      <li><h3 class="brand">No JVM</h3><p>One executable of about 2 MB. It reads class files, jars and the JDK image itself.</p></li>
-      <li><h3 class="brand">Light</h3><p>About 40 MB of memory on a generated project of 100,000 lines.</p></li>
-      <li><h3 class="brand">Quick</h3><p>Hover, definition and completion answer within a few milliseconds.</p></li>
+      <li><h3 class="brand">No JVM</h3><p>One executable of under 4 MB. It reads class files, jars and the JDK image itself.</p></li>
+      <li><h3 class="brand">Light</h3><p>Under 50 MB of memory on a generated project of 100,000 lines.</p></li>
+      <li><h3 class="brand">Quick</h3><p>Hover, definition and completion usually answer within a few milliseconds.</p></li>
       <li><h3 class="brand">Safe</h3><p>It runs no build script or wrapper, starts no other process and never uses the network.</p></li>
-      <li><h3 class="brand">Quiet when unsure</h3><p>A check that cannot be certain stays silent instead of marking correct code as an error.</p></li>
+      <li><h3 class="brand">Close to javac</h3><p>No false error in 15,066 source files of JDK 25 and four open-source projects. A check that is unsure stays silent.</p></li>
       <li><h3 class="brand">Open source</h3><p>Plain Rust under the GPL, with four direct dependencies.</p></li>
     </ul>
   </section>
@@ -108,7 +108,7 @@
     <div class="groups reveal">
       <section>
         <h3>Write</h3>
-        <p>Completion for members, types, imports and methods to override, with types inferred through <code>var</code>, generics and lambdas. Javadoc on hover, signature help, inlay hints and formatting.</p>
+        <p>Completion for members, types, imports and methods to override, also in unfinished code, with types followed through <code>var</code>, generics, lambdas and call chains. Lombok members are known without running it. Javadoc on hover, signature help, inlay hints and formatting.</p>
       </section>
       <section>
         <h3>Navigate</h3>
@@ -125,22 +125,22 @@
     <div class="status reveal">
       <header>
         <h2 id="bench-h">Benchmarks</h2>
-        <p>100,000 generated lines, one LSP client, medians of one run on Windows 11</p>
+        <p>100,000 generated lines, one LSP client, medians, the worse of two runs for arro-jls and the better for Eclipse JDT LS, on Windows 11</p>
       </header>
       <table class="bench">
         <thead><tr><th scope="col"><span class="visually-hidden">Measure</span></th><th scope="col">arro-jls 0.1.0</th><th scope="col">Eclipse JDT LS 1.63</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Memory after indexing and queries</th><td class="mono"><strong>40 MB</strong></td><td class="mono">868 MB</td></tr>
-          <tr><th scope="row">First project-wide symbol search</th><td class="mono"><strong>115 ms</strong></td><td class="mono">1,767 ms</td></tr>
-          <tr><th scope="row">Hover</th><td class="mono"><strong>0.06 ms</strong></td><td class="mono">3.6 ms</td></tr>
-          <tr><th scope="row">Go to definition</th><td class="mono"><strong>0.05 ms</strong></td><td class="mono">2.9 ms</td></tr>
-          <tr><th scope="row">Completion</th><td class="mono"><strong>0.8 ms</strong></td><td class="mono">17 ms</td></tr>
-          <tr><th scope="row">Find references</th><td class="mono"><strong>2.5 ms</strong></td><td class="mono">149 ms</td></tr>
-          <tr><th scope="row">Edit to fresh diagnostics</th><td class="mono"><strong>0.3 ms</strong></td><td class="mono">465 ms</td></tr>
+          <tr><th scope="row">Memory after indexing and queries</th><td class="mono"><strong>48 MB</strong></td><td class="mono">880 MB</td></tr>
+          <tr><th scope="row">Open a file to its diagnostics</th><td class="mono"><strong>15 ms</strong></td><td class="mono">1,832 ms</td></tr>
+          <tr><th scope="row">Hover</th><td class="mono"><strong>0.08 ms</strong></td><td class="mono">4.1 ms</td></tr>
+          <tr><th scope="row">Go to definition</th><td class="mono"><strong>0.06 ms</strong></td><td class="mono">3.7 ms</td></tr>
+          <tr><th scope="row">Completion</th><td class="mono"><strong>0.9 ms</strong></td><td class="mono">18 ms</td></tr>
+          <tr><th scope="row">Find references</th><td class="mono"><strong>3.1 ms</strong></td><td class="mono">187 ms</td></tr>
+          <tr><th scope="row">Edit to fresh diagnostics</th><td class="mono"><strong>0.6 ms</strong></td><td class="mono">460 ms</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="reveal" style="margin-top:18px;max-width:70ch">This is the cost of a request, not equal features: Eclipse JDT LS contains a full Java compiler, while arro-jls does less work and finds fewer problems.</p>
+    <p class="reveal" style="margin-top:18px;max-width:70ch">This is the cost of a request, not equal features: Eclipse JDT LS contains a full Java compiler, while arro-jls misses some errors. In a large library such as Guava, the slowest completions take 100 to 200 ms.</p>
   </section>
 
   <section class="section wrap" aria-labelledby="status-h">
@@ -155,10 +155,10 @@
           <tr><th scope="row">Hover, definition, references, symbols, hierarchies</th><td><span class="state open"><i></i>Works</span></td></tr>
           <tr><th scope="row">Completion, signature help, inlay hints</th><td><span class="state open"><i></i>Works</span></td></tr>
           <tr><th scope="row">Rename, extract, inline, generate, organize imports</th><td><span class="state open"><i></i>Works</span></td></tr>
-          <tr><th scope="row">Diagnostics and quick fixes</th><td><span class="state preview"><i></i>Growing</span></td></tr>
+          <tr><th scope="row">Diagnostics for most errors javac reports, quick fixes</th><td><span class="state open"><i></i>Works</span></td></tr>
           <tr><th scope="row">Maven and Gradle projects, read without running the build</th><td><span class="state preview"><i></i>Preview</span></td></tr>
-          <tr><th scope="row">Completion on call chains and <code>var</code> while the file has a syntax error</th><td><span class="state planned"><i></i>Not yet</span></td></tr>
-          <tr><th scope="row">Lombok and other annotation processors</th><td><span class="state planned"><i></i>Not yet</span></td></tr>
+          <tr><th scope="row">Lombok, the common annotations</th><td><span class="state open"><i></i>Works</span></td></tr>
+          <tr><th scope="row">Other annotation processors</th><td><span class="state planned"><i></i>Not yet</span></td></tr>
         </tbody>
       </table>
     </div>

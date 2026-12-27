@@ -254,15 +254,15 @@
         <p class="kind">Rust · Windows, Linux and macOS · GPL-3.0 open source</p>
         <p class="pitch">A fast, native Java language server written in Rust. Completion, navigation, diagnostics and refactoring for any editor that speaks LSP, without a JVM.</p>
         <div class="panel"><ul class="checks">
-          <li><span><strong>Light.</strong> About 40 MB of memory on a generated project of 100,000 lines, where Eclipse JDT LS takes about 870 MB.</span></li>
-          <li><span><strong>One small program.</strong> About 2 MB. It reads class files, jars and the JDK image itself.</span></li>
+          <li><span><strong>Light.</strong> Under 50 MB of memory on a generated project of 100,000 lines, where Eclipse JDT LS takes about 880 MB.</span></li>
+          <li><span><strong>One small program.</strong> Under 4 MB. It reads class files, jars and the JDK image itself.</span></li>
           <li><span><strong>Safe with code you just cloned.</strong> It runs no build script, starts no other process and never uses the network.</span></li>
-          <li><span><strong>Early preview.</strong> It is not a compiler and finds fewer errors than one; a check that is unsure stays silent.</span></li>
+          <li><span><strong>Early preview.</strong> It finds most of the errors javac would, but does not replace a build; a check that is unsure stays silent.</span></li>
         </ul></div>
         <p class="links"><a class="primary" href="/arro-jls/">Open arro-jls <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8h10.5M9 3.8 13.2 8 9 12.2"/></svg></a><a href="https://github.com/PabloSensei/arro-jls/releases/latest">Download <span class="mono">0.1.0</span></a></p>
       </div>
       <div class="side reveal">
-        <figure class="plate"><div class="fit"><img src="/assets/img/arro-jls/hero.webp" width="1600" height="900" alt="Arro running on arro-jls: completion after owner.getPets().stream() lists the methods of Stream" decoding="async"></div><figcaption><b>arro-jls</b> Completion through a call chain, shown in Arro.</figcaption></figure>
+        <figure class="plate"><div class="fit"><img src="/assets/img/arro-jls/hero.webp" width="1600" height="900" alt="Arro running on arro-jls: completion inside an unfinished lambda lists the methods of Pet" decoding="async"></div><figcaption><b>arro-jls</b> Completion inside an unfinished lambda, shown in Arro.</figcaption></figure>
         <div class="meta-row">
           <div class="requires"><p class="req-head">System requirements</p><dl><dt>Systems</dt><dd>Windows and Linux x86-64, macOS on Apple silicon and Intel</dd><dt>Java</dt><dd>No JVM; an installed JDK is read for its full API</dd></dl></div>
           <span class="sticker"><small>Free</small><span class="mono">0.1.0</span></span>
