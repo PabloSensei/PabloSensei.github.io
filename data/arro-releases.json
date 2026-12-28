@@ -1,63 +1,942 @@
 {
  "repo": "PabloSensei/arro",
- "generatedAt": "2026-11-30T13:02:05.629Z",
+ "generatedAt": "2026-12-28T18:39:16.421Z",
  "latest": {
-  "version": "0.1.34",
-  "tag": "v0.1.34",
-  "date": "2026-11-30T13:02:00Z",
-  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.34",
+  "version": "0.2.0",
+  "tag": "v0.2.0",
+  "date": "2026-12-28T18:38:15Z",
+  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.2.0",
   "assets": [
    {
-    "name": "arro-0.1.34-windows-x86_64.zip",
+    "name": "arro-0.2.0-windows-x86_64.zip",
     "os": "windows",
     "label": "Windows 11 · x86-64 · zip",
     "order": 0,
-    "size": 90169819,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-windows-x86_64.zip"
+    "size": 38640270,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-windows-x86_64.zip"
    },
    {
-    "name": "arro_0.1.34_amd64.deb",
+    "name": "arro_0.2.0_amd64.deb",
     "os": "linux",
     "label": "Debian, Ubuntu · .deb",
     "order": 1,
-    "size": 88080264,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro_0.1.34_amd64.deb"
+    "size": 36836106,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro_0.2.0_amd64.deb"
    },
    {
-    "name": "arro-0.1.34-1.x86_64.rpm",
+    "name": "arro-0.2.0-1.x86_64.rpm",
     "os": "linux",
     "label": "Fedora, RHEL, openSUSE · .rpm",
     "order": 2,
-    "size": 101670346,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-1.x86_64.rpm"
+    "size": 50261886,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-1.x86_64.rpm"
    },
    {
-    "name": "arro-0.1.34-linux-x86_64.tar.gz",
+    "name": "arro-0.2.0-linux-x86_64.tar.gz",
     "os": "linux",
     "label": "Any glibc 2.35+ distro · tar.gz",
     "order": 3,
-    "size": 102067368,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-linux-x86_64.tar.gz"
+    "size": 50700271,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-linux-x86_64.tar.gz"
    },
    {
-    "name": "arro-0.1.34-macos-aarch64.dmg",
+    "name": "arro-0.2.0-macos-aarch64.dmg",
     "os": "macos",
     "label": "Apple silicon · .dmg",
     "order": 4,
-    "size": 96963093,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.dmg"
+    "size": 44691330,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.dmg"
    },
    {
-    "name": "arro-0.1.34-macos-aarch64.zip",
+    "name": "arro-0.2.0-macos-aarch64.zip",
     "os": "macos",
     "label": "Apple silicon · zip",
     "order": 5,
-    "size": 90514313,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.zip"
+    "size": 38782472,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.zip"
    }
   ]
  },
  "releases": [
+  {
+   "version": "0.2.0",
+   "tag": "v0.2.0",
+   "date": "2026-12-28T18:38:15Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.2.0",
+   "prerelease": false,
+   "summary": [],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "Java without a JVM",
+     "items": [
+      {
+       "html": "Java analysis and debugging now run in <a href=\"https://github.com/PabloSensei/arro-jls\">arro-jls</a>, Arro's own language server written in Rust. Eclipse JDT LS and java-debug are no longer included.",
+       "text": "Java analysis and debugging now run in arro-jls, Arro's own language server written in Rust. Eclipse JDT LS and java-debug are no longer included.",
+       "lead": null
+      },
+      {
+       "html": "No JDK is needed to open and edit Java files. A project JDK, from 8 to 25, is still needed to build, run, test and debug.",
+       "text": "No JDK is needed to open and edit Java files. A project JDK, from 8 to 25, is still needed to build, run, test and debug.",
+       "lead": null
+      },
+      {
+       "html": "The language server takes about 50 MB of memory on a generated project of 100,000 lines, where the previous one took about 890 MB.",
+       "text": "The language server takes about 50 MB of memory on a generated project of 100,000 lines, where the previous one took about 890 MB.",
+       "lead": null
+      },
+      {
+       "html": "The Windows download is less than half its former size.",
+       "text": "The Windows download is less than half its former size.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Debugger",
+     "items": [
+      {
+       "html": "The debugger is built into arro-jls: breakpoints with conditions, hit counts and log messages, exceptions, stepping, variables, expressions, returning to an earlier frame and reloading changed classes.",
+       "text": "The debugger is built into arro-jls: breakpoints with conditions, hit counts and log messages, exceptions, stepping, variables, expressions, returning to an earlier frame and reloading changed classes.",
+       "lead": null
+      },
+      {
+       "html": "Expressions with lambdas are not evaluated yet; breakpoints inside lambdas work.",
+       "text": "Expressions with lambdas are not evaluated yet; breakpoints inside lambdas work.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Editor",
+     "items": [
+      {
+       "html": "Completion keeps working inside unfinished statements, lambdas and long call chains.",
+       "text": "Completion keeps working inside unfinished statements, lambdas and long call chains.",
+       "lead": null
+      },
+      {
+       "html": "Lombok works without an agent.",
+       "text": "Lombok works without an agent.",
+       "lead": null
+      },
+      {
+       "html": "Classes written in Kotlin, Groovy and Scala in the same project are known to imports, completion and navigation.",
+       "text": "Classes written in Kotlin, Groovy and Scala in the same project are known to imports, completion and navigation.",
+       "lead": null
+      },
+      {
+       "html": "Library classes without sources open as an outline of their declarations.",
+       "text": "Library classes without sources open as an outline of their declarations.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "AI",
+     "items": [
+      {
+       "html": "<strong>Write Tests</strong> and <strong>Find Bugs</strong> join the AI actions for selected code.",
+       "text": "Write Tests and Find Bugs join the AI actions for selected code.",
+       "lead": "Write Tests"
+      },
+      {
+       "html": "The message box of AI Sessions steps through the messages you sent before.",
+       "text": "The message box of AI Sessions steps through the messages you sent before.",
+       "lead": null
+      },
+      {
+       "html": "Your own messages and the output of tools have Copy buttons.",
+       "text": "Your own messages and the output of tools have Copy buttons.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Database",
+     "items": [
+      {
+       "html": "Tables can be exported as SQL <code>INSERT</code> scripts.",
+       "text": "Tables can be exported as SQL INSERT scripts.",
+       "lead": null
+      },
+      {
+       "html": "The menu of the data grid has <strong>Copy as TSV</strong> and <strong>Copy as JSON</strong>.",
+       "text": "The menu of the data grid has Copy as TSV and Copy as JSON.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Local History",
+     "items": [
+      {
+       "html": "<strong>Put Label</strong> works on the selected file or folder.",
+       "text": "Put Label works on the selected file or folder.",
+       "lead": "Put Label"
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Changed",
+     "items": [
+      {
+       "html": "The settings for the memory of the language server and the variables <code>IDE_JDTLS_HOME</code>, <code>IDE_JAVA_DEBUG_PLUGIN</code> and <code>IDE_JAVA_SERVER</code> are gone. <code>run-arro.cmd</code> is no longer needed; start <code>arro.exe</code> directly.",
+       "text": "The settings for the memory of the language server and the variables IDE_JDTLS_HOME, IDE_JAVA_DEBUG_PLUGIN and IDE_JAVA_SERVER are gone. run-arro.cmd is no longer needed; start arro.exe directly.",
+       "lead": null
+      },
+      {
+       "html": "The first start removes the old workspace data of Eclipse JDT LS from Arro's own state folder.",
+       "text": "The first start removes the old workspace data of Eclipse JDT LS from Arro's own state folder.",
+       "lead": null
+      },
+      {
+       "html": "arro-jls finds most of the errors <code>javac</code> reports, but it is not a compiler: keep running your build.",
+       "text": "arro-jls finds most of the errors javac reports, but it is not a compiler: keep running your build.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 19,
+    "fixed": 0,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.2.0-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 38640270,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.2.0_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 36836106,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro_0.2.0_amd64.deb"
+    },
+    {
+     "name": "arro-0.2.0-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 50261886,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.2.0-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 50700271,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.2.0-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 44691330,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.2.0-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 38782472,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.zip"
+    }
+   ]
+  },
+  {
+   "version": "0.1.38",
+   "tag": "v0.1.38",
+   "date": "2026-12-20T16:43:00Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.38",
+   "prerelease": false,
+   "summary": [],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "AI",
+     "items": [
+      {
+       "html": "AI Sessions chat renders agent replies as Markdown: headings, paragraphs, bulleted and numbered lists, bold/italic text, inline code, clickable links, and fenced code blocks with a language label and monospace styling.",
+       "text": "AI Sessions chat renders agent replies as Markdown: headings, paragraphs, bulleted and numbered lists, bold/italic text, inline code, clickable links, and fenced code blocks with a language label and monospace styling.",
+       "lead": null
+      },
+      {
+       "html": "Agent replies and code blocks have Copy buttons; copying a reply puts the original Markdown text on the clipboard.",
+       "text": "Agent replies and code blocks have Copy buttons; copying a reply puts the original Markdown text on the clipboard.",
+       "lead": null
+      },
+      {
+       "html": "The editor context menu and Find Action now offer <strong>Explain Code</strong> and <strong>Review Code</strong> for selected text. They open AI Sessions with a prepared request and <code>@selection</code> in the message box without sending it automatically.",
+       "text": "The editor context menu and Find Action now offer Explain Code and Review Code for selected text. They open AI Sessions with a prepared request and @selection in the message box without sending it automatically.",
+       "lead": null
+      },
+      {
+       "html": "Saved ACP chat sessions are restored on the next launch as read-only tabs, so previous conversations stay available after restarting the IDE. Up to 20 recent chats are kept per project, long tool output is truncated, and closing a tab removes it from the saved history.",
+       "text": "Saved ACP chat sessions are restored on the next launch as read-only tabs, so previous conversations stay available after restarting the IDE. Up to 20 recent chats are kept per project, long tool output is truncated, and closing a tab removes it from the saved history.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Database",
+     "items": [
+      {
+       "html": "The database data grid can export its current table to <strong>CSV</strong>, <strong>TSV</strong> or <strong>JSON</strong> files from the <strong>Export Data…</strong> menu. Export runs in the background and reports the written path or an error.",
+       "text": "The database data grid can export its current table to CSV, TSV or JSON files from the Export Data… menu. Export runs in the background and reports the written path or an error.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Editor",
+     "items": [
+      {
+       "html": "Reloading a file that changed on disk picks up its new encoding and line endings, and updates the saved document snapshot so a later save keeps the file's current format.",
+       "text": "Reloading a file that changed on disk picks up its new encoding and line endings, and updates the saved document snapshot so a later save keeps the file's current format.",
+       "lead": null
+      },
+      {
+       "html": "<code>Inline</code> refactoring stays available when the language server returns no declaration location; it remains hidden for declarations known to be in a library.",
+       "text": "Inline refactoring stays available when the language server returns no declaration location; it remains hidden for declarations known to be in a library.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Gradle",
+     "items": [
+      {
+       "html": "Built-in Gradle init scripts support Android Gradle Plugin projects (<code>com.android.application</code> and <code>com.android.library</code>): the project model reads Android source sets and resource roots, and the test listener is added to Android test tasks. Existing Gradle 3.3-compatible paths are preserved.",
+       "text": "Built-in Gradle init scripts support Android Gradle Plugin projects (com.android.application and com.android.library): the project model reads Android source sets and resource roots, and the test listener is added to Android test tasks. Existing Gradle 3.3-compatible paths are preserved.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Maintenance",
+     "items": [
+      {
+       "html": "Temporary prompt folders of agent sessions and test sandboxes are cleaned up on drop and after 24 hours.",
+       "text": "Temporary prompt folders of agent sessions and test sandboxes are cleaned up on drop and after 24 hours.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 9,
+    "fixed": 0,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.1.38-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 90424929,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.38/arro-0.1.38-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.1.38_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 88260636,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.38/arro_0.1.38_amd64.deb"
+    },
+    {
+     "name": "arro-0.1.38-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 101967284,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.38/arro-0.1.38-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.1.38-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 102355963,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.38/arro-0.1.38-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.1.38-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 97054784,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.38/arro-0.1.38-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.1.38-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 90791720,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.38/arro-0.1.38-macos-aarch64.zip"
+    }
+   ]
+  },
+  {
+   "version": "0.1.37",
+   "tag": "v0.1.37",
+   "date": "2026-12-09T18:35:28Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.37",
+   "prerelease": false,
+   "summary": [],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "Linux",
+     "items": [
+      {
+       "html": "Closing Arro on X11 no longer aborts with <code>SIGABRT</code> during thread-local teardown: the display connection is released before the application loop returns.",
+       "text": "Closing Arro on X11 no longer aborts with SIGABRT during thread-local teardown: the display connection is released before the application loop returns.",
+       "lead": null
+      },
+      {
+       "html": "Memory pressure checks on Linux now follow <code>/proc/sys/vm/overcommit_memory</code>, preventing false low-memory warnings and premature language server restarts when <code>Committed_AS</code> exceeds <code>CommitLimit</code> under standard overcommit while physical memory is available.",
+       "text": "Memory pressure checks on Linux now follow /proc/sys/vm/overcommit_memory, preventing false low-memory warnings and premature language server restarts when Committed_AS exceeds CommitLimit under standard overcommit while physical memory is available.",
+       "lead": null
+      },
+      {
+       "html": "The settings watcher creates the settings directory before watching it on a clean profile, so <code>settings.json</code> and <code>keymap.json</code> changes take effect immediately without a restart.",
+       "text": "The settings watcher creates the settings directory before watching it on a clean profile, so settings.json and keymap.json changes take effect immediately without a restart.",
+       "lead": null
+      },
+      {
+       "html": "JDK discovery on Unix also checks <code>~/.jenv/versions</code>.",
+       "text": "JDK discovery on Unix also checks ~/.jenv/versions.",
+       "lead": null
+      },
+      {
+       "html": "The JDK download link targets the current operating system instead of always pointing to Windows, and missing-tool instructions show platform-appropriate binary names and paths.",
+       "text": "The JDK download link targets the current operating system instead of always pointing to Windows, and missing-tool instructions show platform-appropriate binary names and paths.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Gradle",
+     "items": [
+      {
+       "html": "Projects using older Gradle versions (such as Gradle 3.3), including nested Gradle subprojects inside Maven repositories, no longer receive unsupported <code>--no-scan</code> (Gradle 4.3+) or <code>--no-configuration-cache</code> (Gradle 6.6+) flags during import, builds, or test runs.",
+       "text": "Projects using older Gradle versions (such as Gradle 3.3), including nested Gradle subprojects inside Maven repositories, no longer receive unsupported --no-scan (Gradle 4.3+) or --no-configuration-cache (Gradle 6.6+) flags during import, builds, or test runs.",
+       "lead": null
+      },
+      {
+       "html": "The Gradle-to-JDK compatibility table now covers JDK 9 through 16, and the language server import automatically selects a compatible installed JDK for <code>java.import.gradle.java.home</code> when the server JDK is newer than the project's Gradle version supports.",
+       "text": "The Gradle-to-JDK compatibility table now covers JDK 9 through 16, and the language server import automatically selects a compatible installed JDK for java.import.gradle.java.home when the server JDK is newer than the project's Gradle version supports.",
+       "lead": null
+      },
+      {
+       "html": "Built-in Gradle init scripts for project model reading, profiling, and test execution now support older Gradle APIs (<code>testRuntime</code> fallback, eager task configuration before 4.9, <code>cacheIf</code> guard, and <code>ResolvedModuleVersion.id</code> lookup).",
+       "text": "Built-in Gradle init scripts for project model reading, profiling, and test execution now support older Gradle APIs (testRuntime fallback, eager task configuration before 4.9, cacheIf guard, and ResolvedModuleVersion.id lookup).",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Markdown",
+     "items": [
+      {
+       "html": "Remote images in Markdown preview download on a bounded worker pool (up to 4 concurrent downloads) instead of blocking the shared background executor.",
+       "text": "Remote images in Markdown preview download on a bounded worker pool (up to 4 concurrent downloads) instead of blocking the shared background executor.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Security",
+     "items": [
+      {
+       "html": "Updated <code>serde_json</code> to <code>1.0.157</code>.",
+       "text": "Updated serde_json to 1.0.157.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 10,
+    "fixed": 0,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.1.37-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 90370500,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.37/arro-0.1.37-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.1.37_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 88173744,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.37/arro_0.1.37_amd64.deb"
+    },
+    {
+     "name": "arro-0.1.37-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 101881764,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.37/arro-0.1.37-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.1.37-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 102269856,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.37/arro-0.1.37-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.1.37-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 96869023,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.37/arro-0.1.37-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.1.37-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 90742672,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.37/arro-0.1.37-macos-aarch64.zip"
+    }
+   ]
+  },
+  {
+   "version": "0.1.36",
+   "tag": "v0.1.36",
+   "date": "2026-12-07T08:47:51Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.36",
+   "prerelease": false,
+   "summary": [],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "Editor and window",
+     "items": [
+      {
+       "html": "Editor splits keep their configured ratio instead of collapsing the left group to a narrow strip on empty groups or long lines. Restoring a saved split layout preserves the split widths.",
+       "text": "Editor splits keep their configured ratio instead of collapsing the left group to a narrow strip on empty groups or long lines. Restoring a saved split layout preserves the split widths.",
+       "lead": null
+      },
+      {
+       "html": "The built-in spelling dictionary recognizes <code>etc</code>, <code>jenkins</code>, and <code>deserializable</code>.",
+       "text": "The built-in spelling dictionary recognizes etc, jenkins, and deserializable.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Debugger",
+     "items": [
+      {
+       "html": "<strong>Evaluate Expression</strong> (Alt+F8) pre-fills the expression from the selected variable in the Variables tree or the last expression from the session history when the editor has no selection and no expression under the caret. An empty field shows an <code>Expression</code> placeholder.",
+       "text": "Evaluate Expression (Alt+F8) pre-fills the expression from the selected variable in the Variables tree or the last expression from the session history when the editor has no selection and no expression under the caret. An empty field shows an Expression placeholder.",
+       "lead": "Evaluate Expression"
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "HTTP client",
+     "items": [
+      {
+       "html": "HTTP requests run on a dedicated worker thread instead of blocking the shared background executor pool, keeping the rest of the IDE responsive during slow requests and <strong>Run All Requests</strong>.",
+       "text": "HTTP requests run on a dedicated worker thread instead of blocking the shared background executor pool, keeping the rest of the IDE responsive during slow requests and Run All Requests.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Git",
+     "items": [
+      {
+       "html": "Continuing a rebase, cherry-pick, or revert no longer fails or blocks when <code>GIT_EDITOR</code> is set in the environment.",
+       "text": "Continuing a rebase, cherry-pick, or revert no longer fails or blocks when GIT_EDITOR is set in the environment.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "fixed",
+     "title": "Fixed",
+     "items": [
+      {
+       "html": "Opening a file in a running Windows instance flushes the acknowledgement on the named pipe before disconnecting, preventing intermittent failures when launching a second instance under load.",
+       "text": "Opening a file in a running Windows instance flushes the acknowledgement on the named pipe before disconnecting, preventing intermittent failures when launching a second instance under load.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 5,
+    "fixed": 1,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.1.36-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 90330026,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.36/arro-0.1.36-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.1.36_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 88246698,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.36/arro_0.1.36_amd64.deb"
+    },
+    {
+     "name": "arro-0.1.36-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 101819854,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.36/arro-0.1.36-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.1.36-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 102213437,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.36/arro-0.1.36-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.1.36-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 96984294,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.36/arro-0.1.36-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.1.36-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 90703478,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.36/arro-0.1.36-macos-aarch64.zip"
+    }
+   ]
+  },
+  {
+   "version": "0.1.35",
+   "tag": "v0.1.35",
+   "date": "2026-12-03T20:54:49Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.1.35",
+   "prerelease": false,
+   "summary": [],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "improved",
+     "title": "Editor",
+     "items": [
+      {
+       "html": "The documentation of a completion row opens beside the list and never covers the list, also near the bottom of the window.",
+       "text": "The documentation of a completion row opens beside the list and never covers the list, also near the bottom of the window.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Quick Documentation</strong> no longer overflows the stack on large javadoc. <code>arro.exe</code> gets an 8 MB stack on Windows and the trees of documentation are bounded and flatter.",
+       "text": "Quick Documentation no longer overflows the stack on large javadoc. arro.exe gets an 8 MB stack on Windows and the trees of documentation are bounded and flatter.",
+       "lead": "Quick Documentation"
+      },
+      {
+       "html": "Code vision sits above the annotations of a declaration. Methods that a framework such as Spring calls no longer say &quot;no usages&quot;.",
+       "text": "Code vision sits above the annotations of a declaration. Methods that a framework such as Spring calls no longer say \"no usages\".",
+       "lead": null
+      },
+      {
+       "html": "A Java file shows the icon of its type: interface, enum, record, annotation or abstract class, in the project tree, tabs, recent files, search and the commit window.",
+       "text": "A Java file shows the icon of its type: interface, enum, record, annotation or abstract class, in the project tree, tabs, recent files, search and the commit window.",
+       "lead": null
+      },
+      {
+       "html": "<strong>Enter</strong> takes the blanks after the caret with it, so the next line keeps the indent of the line above.",
+       "text": "Enter takes the blanks after the caret with it, so the next line keeps the indent of the line above.",
+       "lead": "Enter"
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Window and lists",
+     "items": [
+      {
+       "html": "The title bar shortens the branch first, then moves the menu to its overflow row, then shortens the run configuration, so the window buttons stay in the window. Names end with an ellipsis.",
+       "text": "The title bar shortens the branch first, then moves the menu to its overflow row, then shortens the run configuration, so the window buttons stay in the window. Names end with an ellipsis.",
+       "lead": null
+      },
+      {
+       "html": "Recent Files keeps a gap before the path. Endpoints and Beans are trees with the same rows as the project tree. Long labels end with an ellipsis.",
+       "text": "Recent Files keeps a gap before the path. Endpoints and Beans are trees with the same rows as the project tree. Long labels end with an ellipsis.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Consoles",
+     "items": [
+      {
+       "html": "The consoles of Run, Debug and Services select text with the mouse, copy with Ctrl+C, select all with Ctrl+A and offer Copy in their menu. Shift extends the selection and it follows wrapped lines.",
+       "text": "The consoles of Run, Debug and Services select text with the mouse, copy with Ctrl+C, select all with Ctrl+A and offer Copy in their menu. Shift extends the selection and it follows wrapped lines.",
+       "lead": null
+      },
+      {
+       "html": "Ctrl+C and Ctrl+A in a console without a selection go on to the rest of the window, so the test tree and the variables copy their rows again.",
+       "text": "Ctrl+C and Ctrl+A in a console without a selection go on to the rest of the window, so the test tree and the variables copy their rows again.",
+       "lead": null
+      },
+      {
+       "html": "A drag past the edge of a console scrolls it and the selection follows. A console filtered by text copies only the lines it shows.",
+       "text": "A drag past the edge of a console scrolls it and the selection follows. A console filtered by text copies only the lines it shows.",
+       "lead": null
+      },
+      {
+       "html": "A text field draws the line as one text with the selection and the caret over it, so selecting no longer moves glyphs.",
+       "text": "A text field draws the line as one text with the selection and the caret over it, so selecting no longer moves glyphs.",
+       "lead": null
+      },
+      {
+       "html": "Maven prints its output as UTF-8, so Cyrillic and symbols in the build log no longer turn into question marks.",
+       "text": "Maven prints its output as UTF-8, so Cyrillic and symbols in the build log no longer turn into question marks.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Database",
+     "items": [
+      {
+       "html": "The tree walks with the keyboard: arrows move, Right opens a source and connects it, Left folds a row, Enter opens the data of a table, Ctrl+Shift+F10 opens the console of the source with the focus, Ctrl+C copies the row.",
+       "text": "The tree walks with the keyboard: arrows move, Right opens a source and connects it, Left folds a row, Enter opens the data of a table, Ctrl+Shift+F10 opens the console of the source with the focus, Ctrl+C copies the row.",
+       "lead": null
+      },
+      {
+       "html": "A source opens to the schema the driver names (for H2, <code>PUBLIC</code>). System schemas are never the default, even on a new empty database.",
+       "text": "A source opens to the schema the driver names (for H2, PUBLIC). System schemas are never the default, even on a new empty database.",
+       "lead": null
+      },
+      {
+       "html": "A refused connection removes the &quot;Reading the schema…&quot; line and leaves the error under the source.",
+       "text": "A refused connection removes the \"Reading the schema…\" line and leaves the error under the source.",
+       "lead": null
+      },
+      {
+       "html": "The password dialog returns the focus to the tree, so the next Ctrl+Shift+F10 opens the console instead of a run configuration.",
+       "text": "The password dialog returns the focus to the tree, so the next Ctrl+Shift+F10 opens the console instead of a run configuration.",
+       "lead": null
+      },
+      {
+       "html": "Ctrl+Enter closes the completion list of the console before the result appears.",
+       "text": "Ctrl+Enter closes the completion list of the console before the result appears.",
+       "lead": null
+      },
+      {
+       "html": "A data tab names its source, schema and table in the status bar. The console that the IDE saves itself shows no unsaved mark.",
+       "text": "A data tab names its source, schema and table in the status bar. The console that the IDE saves itself shows no unsaved mark.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Git",
+     "items": [
+      {
+       "html": "The graph column of the log follows the lanes of the filtered list. The history of one file keeps the width of its own rows instead of the width of the whole repository.",
+       "text": "The graph column of the log follows the lanes of the filtered list. The history of one file keeps the width of its own rows instead of the width of the whole repository.",
+       "lead": null
+      },
+      {
+       "html": "Repository Diff opens on the first difference and scrolls to the change past folded imports and label rows.",
+       "text": "Repository Diff opens on the first difference and scrolls to the change past folded imports and label rows.",
+       "lead": null
+      },
+      {
+       "html": "Comparison panes show no code vision rows and do not collapse folds when they open.",
+       "text": "Comparison panes show no code vision rows and do not collapse folds when they open.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Run, build and tests",
+     "items": [
+      {
+       "html": "<strong>Choose Run/Debug Configuration</strong> lists the target at the caret, the configurations with their icons and Edit Configurations. Find Action knows Run… and Debug….",
+       "text": "Choose Run/Debug Configuration lists the target at the caret, the configurations with their icons and Edit Configurations. Find Action knows Run… and Debug….",
+       "lead": "Choose Run/Debug Configuration"
+      },
+      {
+       "html": "A test run in a multi-module Maven project runs in the module of its tests.",
+       "text": "A test run in a multi-module Maven project runs in the module of its tests.",
+       "lead": null
+      },
+      {
+       "html": "Maven gets the JDK named by the release in parent POMs, from the disk or the local repository.",
+       "text": "Maven gets the JDK named by the release in parent POMs, from the disk or the local repository.",
+       "lead": null
+      },
+      {
+       "html": "A test aborted by a failed assumption counts as ignored, not failed.",
+       "text": "A test aborted by a failed assumption counts as ignored, not failed.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Debugger",
+     "items": [
+      {
+       "html": "Variables show the size of collections and maps as <code>size = N</code> in grey after the identity. The value of a collection in the line of the editor shows it too.",
+       "text": "Variables show the size of collections and maps as size = N in grey after the identity. The value of a collection in the line of the editor shows it too.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "fixed",
+     "title": "Fixed",
+     "items": [
+      {
+       "html": "A refactoring that writes a closed file takes the line ends of the server's new text from the file, so a CRLF file no longer gets CR CR LF from the edit onward.",
+       "text": "A refactoring that writes a closed file takes the line ends of the server's new text from the file, so a CRLF file no longer gets CR CR LF from the edit onward.",
+       "lead": null
+      },
+      {
+       "html": "A stray line indented with two spaces no longer makes a file indented with four look indented by two.",
+       "text": "A stray line indented with two spaces no longer makes a file indented with four look indented by two.",
+       "lead": null
+      },
+      {
+       "html": "A script keeps an escaped semicolon in a step. A script that cannot be read closes the window with a failure.",
+       "text": "A script keeps an escaped semicolon in a step. A script that cannot be read closes the window with a failure.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 26,
+    "fixed": 3,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.1.35-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 90315916,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.35/arro-0.1.35-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.1.35_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 88266022,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.35/arro_0.1.35_amd64.deb"
+    },
+    {
+     "name": "arro-0.1.35-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 101835940,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.35/arro-0.1.35-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.1.35-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 102227945,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.35/arro-0.1.35-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.1.35-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 96929416,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.35/arro-0.1.35-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.1.35-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 90661015,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.1.35/arro-0.1.35-macos-aarch64.zip"
+    }
+   ]
+  },
   {
    "version": "0.1.34",
    "tag": "v0.1.34",
@@ -4314,11 +5193,6 @@
        "lead": null
       },
       {
-       "html": "Linux and macOS: the whole test suite is green on both systems.",
-       "text": "Linux and macOS: the whole test suite is green on both systems.",
-       "lead": null
-      },
-      {
        "html": "---",
        "text": "---",
        "para": true
@@ -4334,7 +5208,7 @@
    "counts": {
     "new": 16,
     "improved": 2,
-    "fixed": 5,
+    "fixed": 4,
     "hood": 0,
     "limits": 0
    },
@@ -4736,34 +5610,13 @@
        "lead": "Terminal"
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "Every release is now a draft until its Windows, Linux and macOS archives are all attached and checked, so a release never appears without its downloads.",
-       "text": "Every release is now a draft until its Windows, Linux and macOS archives are all attached and checked, so a release never appears without its downloads.",
-       "lead": null
-      },
-      {
-       "html": "A live smoke run presses every button of the side stripes and closes the window with a program running in the terminal before each release.",
-       "text": "A live smoke run presses every button of the side stripes and closes the window with a program running in the terminal before each release.",
-       "lead": null
-      },
-      {
-       "html": "The build only re-checks the parts of the project a change touches.",
-       "text": "The build only re-checks the parts of the project a change touches.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 0,
     "improved": 0,
     "fixed": 1,
-    "hood": 3,
+    "hood": 0,
     "limits": 0
    },
    "assets": [
@@ -4902,34 +5755,13 @@
        "lead": null
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "The Linux download is smaller: the program no longer carries its debug info.",
-       "text": "The Linux download is smaller: the program no longer carries its debug info.",
-       "lead": null
-      },
-      {
-       "html": "The language server and debugger clients are now tested against real servers for another language (Python), to keep the core free of Java-only assumptions.",
-       "text": "The language server and debugger clients are now tested against real servers for another language (Python), to keep the core free of Java-only assumptions.",
-       "lead": null
-      },
-      {
-       "html": "The README explains how to install on Linux and macOS.",
-       "text": "The README explains how to install on Linux and macOS.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 0,
     "improved": 2,
     "fixed": 3,
-    "hood": 3,
+    "hood": 0,
     "limits": 0
    },
    "assets": [
@@ -4997,29 +5829,13 @@
        "lead": "Closing a project window"
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "Arro builds on systems without a release of its own, such as Linux on ARM; updates are turned off there.",
-       "text": "Arro builds on systems without a release of its own, such as Linux on ARM; updates are turned off there.",
-       "lead": null
-      },
-      {
-       "html": "The release now builds a Linux archive as well as the macOS one. Neither has been tried on a real machine yet, so Windows remains the supported download.",
-       "text": "The release now builds a Linux archive as well as the macOS one. Neither has been tried on a real machine yet, so Windows remains the supported download.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 0,
     "improved": 0,
     "fixed": 4,
-    "hood": 2,
+    "hood": 0,
     "limits": 0
    },
    "assets": [
@@ -5080,29 +5896,13 @@
        "lead": "Find in Files"
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "The updater picks the archive of the system it runs on, and the release can now carry Linux and macOS archives built by GitHub Actions. They are not tested on real machines yet, so Windows remains the only supported download.",
-       "text": "The updater picks the archive of the system it runs on, and the release can now carry Linux and macOS archives built by GitHub Actions. They are not tested on real machines yet, so Windows remains the only supported download.",
-       "lead": null
-      },
-      {
-       "html": "On macOS the tool windows, Run and Debug use the keys of IntelliJ IDEA for macOS.",
-       "text": "On macOS the tool windows, Run and Debug use the keys of IntelliJ IDEA for macOS.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 0,
     "improved": 0,
     "fixed": 3,
-    "hood": 2,
+    "hood": 0,
     "limits": 0
    },
    "assets": [
@@ -5156,24 +5956,13 @@
        "lead": "Search Everywhere"
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "Arro is now built and tested on Windows, Linux and macOS on every push, and several tests that failed only under load wait for the event they need instead of a clock. There is no macOS or Linux download yet.",
-       "text": "Arro is now built and tested on Windows, Linux and macOS on every push, and several tests that failed only under load wait for the event they need instead of a clock. There is no macOS or Linux download yet.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 0,
     "improved": 1,
     "fixed": 1,
-    "hood": 1,
+    "hood": 0,
     "limits": 0
    },
    "assets": [
@@ -5213,29 +6002,13 @@
        "lead": "Hot swap"
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "Typing and moving the caret now update only the status bar and the tab title instead of asking the whole window to redraw. More of this work is coming.",
-       "text": "Typing and moving the caret now update only the status bar and the tab title instead of asking the whole window to redraw. More of this work is coming.",
-       "lead": null
-      },
-      {
-       "html": "macOS groundwork: platform layer, a Cmd keymap that follows IntelliJ IDEA for macOS, a native menu bar and an <code>Arro.app</code> bundle. Arro is now built and tested on Windows, Linux and macOS on every push. There is no macOS or Linux download yet.",
-       "text": "macOS groundwork: platform layer, a Cmd keymap that follows IntelliJ IDEA for macOS, a native menu bar and an Arro.app bundle. Arro is now built and tested on Windows, Linux and macOS on every push. There is no macOS or Linux download yet.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 0,
     "improved": 0,
     "fixed": 2,
-    "hood": 2,
+    "hood": 0,
     "limits": 0
    },
    "assets": [
@@ -5280,29 +6053,13 @@
        "lead": "Branch tree"
       }
      ]
-    },
-    {
-     "kind": "hood",
-     "title": "Under the hood",
-     "items": [
-      {
-       "html": "The process, terminal and file layers now build and pass their tests on Linux. There is no Linux download yet; it comes in a later release, together with macOS.",
-       "text": "The process, terminal and file layers now build and pass their tests on Linux. There is no Linux download yet; it comes in a later release, together with macOS.",
-       "lead": null
-      },
-      {
-       "html": "Tests no longer leave temporary folders behind.",
-       "text": "Tests no longer leave temporary folders behind.",
-       "lead": null
-      }
-     ]
     }
    ],
    "counts": {
     "new": 3,
     "improved": 0,
     "fixed": 0,
-    "hood": 2,
+    "hood": 0,
     "limits": 0
    },
    "assets": [

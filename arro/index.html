@@ -55,7 +55,7 @@
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.4 7 8 10.6 11.6 7M2.8 13.6h10.4"/></svg>
             <span>Download for <span data-os-name>your system</span></span>
           </a>
-          <p class="meta">Free · version <span class="mono" data-arro-version>0.1.34</span> · <span data-arro-date>30 Nov 2026</span> · <a href="#download">All systems</a> · <a href="/arro/changelog/">What’s new</a></p>
+          <p class="meta">Free · version <span class="mono" data-arro-version>0.2.0</span> · <span data-arro-date>28 Dec 2026</span> · <a href="#download">All systems</a> · <a href="/arro/changelog/">What’s new</a></p>
         </div>
         <p class="edition"><strong>Young and moving fast.</strong> Arro is used for real work every day, but expect rough edges and changes between versions. Bug reports are very welcome.</p>
       </div>
@@ -63,9 +63,9 @@
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Arro box. Arrow keys turn it, Enter turns it over.">
-      <div class="face front" aria-hidden="true"><canvas class="art" data-art="arro"></canvas><div class="front-type"><div><div class="pname brand">Arro</div><div class="ptag">The Java IDE, native, written in Rust</div></div><div></div><div class="pfor">For Windows, Linux and&nbsp;macOS</div><span class="sticker"><small>Free</small><span class="mono"><span data-arro-version>0.1.34</span></span></span></div></div>
-      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">Arro</div><ul class="checks"><li>IntelliJ keys and menus</li><li>GPU-rendered UI</li><li>Run, test, debug, Git</li></ul><p class="reqline"><b>Requires</b> Windows 11, Linux, macOS · JDK 25+</p><div class="barcode"><svg data-barcode="ARRO"></svg><span>ARRO <span data-arro-version>0.1.34</span></span></div></div></div>
-      <div class="face right spine" aria-hidden="true"><div class="stack"><span class="sname">Arro</span><span class="mono"><span data-arro-version>0.1.34</span></span></div></div>
+      <div class="face front" aria-hidden="true"><canvas class="art" data-art="arro"></canvas><div class="front-type"><div><div class="pname brand">Arro</div><div class="ptag">The Java IDE, native, written in Rust</div></div><div></div><div class="pfor">For Windows, Linux and&nbsp;macOS</div><span class="sticker"><small>Free</small><span class="mono"><span data-arro-version>0.2.0</span></span></span></div></div>
+      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">Arro</div><ul class="checks"><li>IntelliJ keys and menus</li><li>GPU-rendered UI</li><li>Run, test, debug, Git</li></ul><p class="reqline"><b>Requires</b> Windows 11, Linux, macOS</p><div class="barcode"><svg data-barcode="ARRO"></svg><span>ARRO <span data-arro-version>0.2.0</span></span></div></div></div>
+      <div class="face right spine" aria-hidden="true"><div class="stack"><span class="sname">Arro</span><span class="mono"><span data-arro-version>0.2.0</span></span></div></div>
       <div class="face left spine" aria-hidden="true"><div class="stack"><span class="sname">Rust · GPUI</span></div></div>
       <div class="face top" aria-hidden="true"><img src="/assets/img/arro/icon-256.png" alt=""></div>
       <div class="face bottom" aria-hidden="true"></div>
@@ -94,7 +94,7 @@
     <ul class="claims reveal">
       <li><h3 class="brand">Native and fast</h3><p>Rust from top to bottom and a GPU-rendered UI on GPUI. No Electron, no web view, no JavaScript in the interface.</p></li>
       <li><h3 class="brand">Home for IntelliJ users</h3><p>The same shortcuts (Shift Shift, Ctrl+N, Alt+Enter, Ctrl+Alt+L, Shift+F10), the same menus and the same tool windows. Moving over takes minutes, not weeks.</p></li>
-      <li><h3 class="brand">Light</h3><p>The IDE itself stays small. The heavy lifting goes to the Eclipse JDT Language Server, which Arro starts, watches and restarts for you.</p></li>
+      <li><h3 class="brand">Light</h3><p>The IDE itself stays small. Java analysis and debugging run in <a href="/arro-jls/">arro-jls</a>, a language server written in Rust, without a JVM.</p></li>
       <li><h3 class="brand">AI-native</h3><p>Claude Code, Codex and any MCP client work with Arro, not around it. They read diagnostics, usages and the project structure from the IDE, set breakpoints and step through a test in Arro’s own debugger. Their edits come to you as hunks to accept or reject, they build and run tests only with your permission, and <strong>Fix with AI</strong> sends an error to an agent from where you see it.</p></li>
       <li><h3 class="brand">Safe with code you just cloned</h3><p>A project you have not trusted yet opens in Safe Mode: read, search and use Git, while no build script, Maven or Gradle wrapper, compiler plugin or language server runs until you press Trust Project.</p></li>
       <li><h3 class="brand">Never freezes on a tool</h3><p>Builds, Git, the language server and the debugger all run outside the UI thread. A slow Maven import does not stop typing.</p></li>
@@ -211,30 +211,30 @@
 
   <section class="section wrap" id="download" aria-labelledby="download-h">
     <div class="section-head reveal">
-      <h2 class="h-section" id="download-h">Download <span class="mono ver-small" data-arro-version>0.1.34</span></h2>
-      <p>Free. Every file has a <code>.sha256</code> checksum next to it on the <a href="https://github.com/PabloSensei/arro/releases/latest">release page</a>. Install a JDK 25 or newer for the language server; your projects can still build on their own JDK, from 8 to 25.</p>
+      <h2 class="h-section" id="download-h">Download <span class="mono ver-small" data-arro-version>0.2.0</span></h2>
+      <p>Free. Every file has a <code>.sha256</code> checksum next to it on the <a href="https://github.com/PabloSensei/arro/releases/latest">release page</a>. No JDK is needed to open and edit Java files; building, running and debugging a project need its JDK, from 8 to 25.</p>
     </div>
     <div class="coupon reveal"><div class="downloads">
     <!-- downloads:start -->
       <div class="dl-os" data-os="windows">
         <h3>Windows</h3>
         <ul>
-          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-windows-x86_64.zip"><span class="dl-label">Windows 11 · x86-64 · zip</span><span class="dl-file">arro-0.1.34-windows-x86_64.zip</span><span class="dl-size">90 MB</span></a></li>
+          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-windows-x86_64.zip"><span class="dl-label">Windows 11 · x86-64 · zip</span><span class="dl-file">arro-0.2.0-windows-x86_64.zip</span><span class="dl-size">39 MB</span></a></li>
         </ul>
       </div>
       <div class="dl-os" data-os="linux">
         <h3>Linux</h3>
         <ul>
-          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro_0.1.34_amd64.deb"><span class="dl-label">Debian, Ubuntu · .deb</span><span class="dl-file">arro_0.1.34_amd64.deb</span><span class="dl-size">88 MB</span></a></li>
-          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-1.x86_64.rpm"><span class="dl-label">Fedora, RHEL, openSUSE · .rpm</span><span class="dl-file">arro-0.1.34-1.x86_64.rpm</span><span class="dl-size">102 MB</span></a></li>
-          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-linux-x86_64.tar.gz"><span class="dl-label">Any glibc 2.35+ distro · tar.gz</span><span class="dl-file">arro-0.1.34-linux-x86_64.tar.gz</span><span class="dl-size">102 MB</span></a></li>
+          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro_0.2.0_amd64.deb"><span class="dl-label">Debian, Ubuntu · .deb</span><span class="dl-file">arro_0.2.0_amd64.deb</span><span class="dl-size">37 MB</span></a></li>
+          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-1.x86_64.rpm"><span class="dl-label">Fedora, RHEL, openSUSE · .rpm</span><span class="dl-file">arro-0.2.0-1.x86_64.rpm</span><span class="dl-size">50 MB</span></a></li>
+          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-linux-x86_64.tar.gz"><span class="dl-label">Any glibc 2.35+ distro · tar.gz</span><span class="dl-file">arro-0.2.0-linux-x86_64.tar.gz</span><span class="dl-size">51 MB</span></a></li>
         </ul>
       </div>
       <div class="dl-os" data-os="macos">
         <h3>macOS</h3>
         <ul>
-          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.dmg"><span class="dl-label">Apple silicon · .dmg</span><span class="dl-file">arro-0.1.34-macos-aarch64.dmg</span><span class="dl-size">97 MB</span></a></li>
-          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.1.34/arro-0.1.34-macos-aarch64.zip"><span class="dl-label">Apple silicon · zip</span><span class="dl-file">arro-0.1.34-macos-aarch64.zip</span><span class="dl-size">91 MB</span></a></li>
+          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.dmg"><span class="dl-label">Apple silicon · .dmg</span><span class="dl-file">arro-0.2.0-macos-aarch64.dmg</span><span class="dl-size">45 MB</span></a></li>
+          <li><a class="dl" href="https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.zip"><span class="dl-label">Apple silicon · zip</span><span class="dl-file">arro-0.2.0-macos-aarch64.zip</span><span class="dl-size">39 MB</span></a></li>
         </ul>
       </div>
     <!-- downloads:end -->
@@ -261,7 +261,7 @@
       </div>
       <div class="prose reveal">
         <h2 class="label" style="margin-top:12px">Standing on the work of others</h2>
-        <p><a href="https://github.com/zed-industries/zed">GPUI</a> by Zed Industries for the UI, the <a href="https://github.com/eclipse-jdtls/eclipse.jdt.ls">Eclipse JDT Language Server</a> and <a href="https://github.com/microsoft/java-debug">java-debug</a> for Java, <a href="https://tree-sitter.github.io/">tree-sitter</a> for parsing, <a href="https://lucide.dev">Lucide</a> for icon shapes, and the Inter and JetBrains Mono fonts.</p>
+        <p><a href="https://github.com/zed-industries/zed">GPUI</a> by Zed Industries for the UI, <a href="/arro-jls/">arro-jls</a> for Java, <a href="https://tree-sitter.github.io/">tree-sitter</a> for parsing, <a href="https://lucide.dev">Lucide</a> for icon shapes, and the Inter and JetBrains Mono fonts.</p>
         <p><a href="https://github.com/PabloSensei/arro">Source on GitHub</a></p>
       </div>
     </div>

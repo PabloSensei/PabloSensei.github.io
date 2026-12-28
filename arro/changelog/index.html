@@ -49,7 +49,7 @@
     <canvas data-art="arro" data-t="1.2" aria-hidden="true"></canvas>
     <div class="wrap">
       <h1 class="brand" id="page-h">Changelog</h1>
-      <p class="lede">All <span data-arro-count>35</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.1.34</span>, from <span data-arro-date>30 Nov 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
+      <p class="lede">All <span data-arro-count>40</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.2.0</span>, from <span data-arro-date>28 Dec 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
     </div>
   </section>
 
@@ -81,11 +81,274 @@
 
     <div class="releases" id="releases">
     <!-- releases:start -->
-    <article class="release is-latest" id="v0.1.34" data-version="0.1.34" data-total="40">
+    <article class="release is-latest" id="v0.2.0" data-version="0.2.0" data-total="19">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.2.0" aria-label="Link to Arro 0.2.0">#</a>
+        <h2><span class="rel-name">Arro</span> 0.2.0</h2>
+        <p class="rel-meta"><time datetime="2026-12-28T18:38:15Z">28 December 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.2.0">Release page</a></p>
+      </header>
+      
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Java without a JVM <span class="count">4</span></h3>
+        <ul>
+          <li data-text="java analysis and debugging now run in arro-jls, arro's own language server written in rust. eclipse jdt ls and java-debug are no longer included.">Java analysis and debugging now run in <a href="https://github.com/PabloSensei/arro-jls">arro-jls</a>, Arro's own language server written in Rust. Eclipse JDT LS and java-debug are no longer included.</li>
+          <li data-text="no jdk is needed to open and edit java files. a project jdk, from 8 to 25, is still needed to build, run, test and debug.">No JDK is needed to open and edit Java files. A project JDK, from 8 to 25, is still needed to build, run, test and debug.</li>
+          <li data-text="the language server takes about 50 mb of memory on a generated project of 100,000 lines, where the previous one took about 890 mb.">The language server takes about 50 MB of memory on a generated project of 100,000 lines, where the previous one took about 890 MB.</li>
+          <li data-text="the windows download is less than half its former size.">The Windows download is less than half its former size.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Debugger <span class="count">2</span></h3>
+        <ul>
+          <li data-text="the debugger is built into arro-jls: breakpoints with conditions, hit counts and log messages, exceptions, stepping, variables, expressions, returning to an earlier frame and reloading changed classes.">The debugger is built into arro-jls: breakpoints with conditions, hit counts and log messages, exceptions, stepping, variables, expressions, returning to an earlier frame and reloading changed classes.</li>
+          <li data-text="expressions with lambdas are not evaluated yet; breakpoints inside lambdas work.">Expressions with lambdas are not evaluated yet; breakpoints inside lambdas work.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor <span class="count">4</span></h3>
+        <ul>
+          <li data-text="completion keeps working inside unfinished statements, lambdas and long call chains.">Completion keeps working inside unfinished statements, lambdas and long call chains.</li>
+          <li data-text="lombok works without an agent.">Lombok works without an agent.</li>
+          <li data-text="classes written in kotlin, groovy and scala in the same project are known to imports, completion and navigation.">Classes written in Kotlin, Groovy and Scala in the same project are known to imports, completion and navigation.</li>
+          <li data-text="library classes without sources open as an outline of their declarations.">Library classes without sources open as an outline of their declarations.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>AI <span class="count">3</span></h3>
+        <ul>
+          <li data-text="write tests and find bugs join the ai actions for selected code."><strong>Write Tests</strong> and <strong>Find Bugs</strong> join the AI actions for selected code.</li>
+          <li data-text="the message box of ai sessions steps through the messages you sent before.">The message box of AI Sessions steps through the messages you sent before.</li>
+          <li data-text="your own messages and the output of tools have copy buttons.">Your own messages and the output of tools have Copy buttons.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Database <span class="count">2</span></h3>
+        <ul>
+          <li data-text="tables can be exported as sql insert scripts.">Tables can be exported as SQL <code>INSERT</code> scripts.</li>
+          <li data-text="the menu of the data grid has copy as tsv and copy as json.">The menu of the data grid has <strong>Copy as TSV</strong> and <strong>Copy as JSON</strong>.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Local History <span class="count">1</span></h3>
+        <ul>
+          <li data-text="put label works on the selected file or folder."><strong>Put Label</strong> works on the selected file or folder.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Changed <span class="count">3</span></h3>
+        <ul>
+          <li data-text="the settings for the memory of the language server and the variables ide_jdtls_home, ide_java_debug_plugin and ide_java_server are gone. run-arro.cmd is no longer needed; start arro.exe directly.">The settings for the memory of the language server and the variables <code>IDE_JDTLS_HOME</code>, <code>IDE_JAVA_DEBUG_PLUGIN</code> and <code>IDE_JAVA_SERVER</code> are gone. <code>run-arro.cmd</code> is no longer needed; start <code>arro.exe</code> directly.</li>
+          <li data-text="the first start removes the old workspace data of eclipse jdt ls from arro's own state folder.">The first start removes the old workspace data of Eclipse JDT LS from Arro's own state folder.</li>
+          <li data-text="arro-jls finds most of the errors javac reports, but it is not a compiler: keep running your build.">arro-jls finds most of the errors <code>javac</code> reports, but it is not a compiler: keep running your build.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.38" data-version="0.1.38" data-total="9">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.1.38" aria-label="Link to Arro 0.1.38">#</a>
+        <h2><span class="rel-name">Arro</span> 0.1.38</h2>
+        <p class="rel-meta"><time datetime="2026-12-20T16:43:00Z">20 December 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.38">Release page</a></p>
+      </header>
+      
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>AI <span class="count">4</span></h3>
+        <ul>
+          <li data-text="ai sessions chat renders agent replies as markdown: headings, paragraphs, bulleted and numbered lists, bold/italic text, inline code, clickable links, and fenced code blocks with a language label and monospace styling.">AI Sessions chat renders agent replies as Markdown: headings, paragraphs, bulleted and numbered lists, bold/italic text, inline code, clickable links, and fenced code blocks with a language label and monospace styling.</li>
+          <li data-text="agent replies and code blocks have copy buttons; copying a reply puts the original markdown text on the clipboard.">Agent replies and code blocks have Copy buttons; copying a reply puts the original Markdown text on the clipboard.</li>
+          <li data-text="the editor context menu and find action now offer explain code and review code for selected text. they open ai sessions with a prepared request and @selection in the message box without sending it automatically.">The editor context menu and Find Action now offer <strong>Explain Code</strong> and <strong>Review Code</strong> for selected text. They open AI Sessions with a prepared request and <code>@selection</code> in the message box without sending it automatically.</li>
+          <li data-text="saved acp chat sessions are restored on the next launch as read-only tabs, so previous conversations stay available after restarting the ide. up to 20 recent chats are kept per project, long tool output is truncated, and closing a tab removes it from the saved history.">Saved ACP chat sessions are restored on the next launch as read-only tabs, so previous conversations stay available after restarting the IDE. Up to 20 recent chats are kept per project, long tool output is truncated, and closing a tab removes it from the saved history.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Database <span class="count">1</span></h3>
+        <ul>
+          <li data-text="the database data grid can export its current table to csv, tsv or json files from the export data… menu. export runs in the background and reports the written path or an error.">The database data grid can export its current table to <strong>CSV</strong>, <strong>TSV</strong> or <strong>JSON</strong> files from the <strong>Export Data…</strong> menu. Export runs in the background and reports the written path or an error.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor <span class="count">2</span></h3>
+        <ul>
+          <li data-text="reloading a file that changed on disk picks up its new encoding and line endings, and updates the saved document snapshot so a later save keeps the file's current format.">Reloading a file that changed on disk picks up its new encoding and line endings, and updates the saved document snapshot so a later save keeps the file's current format.</li>
+          <li data-text="inline refactoring stays available when the language server returns no declaration location; it remains hidden for declarations known to be in a library."><code>Inline</code> refactoring stays available when the language server returns no declaration location; it remains hidden for declarations known to be in a library.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Gradle <span class="count">1</span></h3>
+        <ul>
+          <li data-text="built-in gradle init scripts support android gradle plugin projects (com.android.application and com.android.library): the project model reads android source sets and resource roots, and the test listener is added to android test tasks. existing gradle 3.3-compatible paths are preserved.">Built-in Gradle init scripts support Android Gradle Plugin projects (<code>com.android.application</code> and <code>com.android.library</code>): the project model reads Android source sets and resource roots, and the test listener is added to Android test tasks. Existing Gradle 3.3-compatible paths are preserved.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Maintenance <span class="count">1</span></h3>
+        <ul>
+          <li data-text="temporary prompt folders of agent sessions and test sandboxes are cleaned up on drop and after 24 hours.">Temporary prompt folders of agent sessions and test sandboxes are cleaned up on drop and after 24 hours.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.37" data-version="0.1.37" data-total="10">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.1.37" aria-label="Link to Arro 0.1.37">#</a>
+        <h2><span class="rel-name">Arro</span> 0.1.37</h2>
+        <p class="rel-meta"><time datetime="2026-12-09T18:35:28Z">9 December 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.37">Release page</a></p>
+      </header>
+      
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Linux <span class="count">5</span></h3>
+        <ul>
+          <li data-text="closing arro on x11 no longer aborts with sigabrt during thread-local teardown: the display connection is released before the application loop returns.">Closing Arro on X11 no longer aborts with <code>SIGABRT</code> during thread-local teardown: the display connection is released before the application loop returns.</li>
+          <li data-text="memory pressure checks on linux now follow /proc/sys/vm/overcommit_memory, preventing false low-memory warnings and premature language server restarts when committed_as exceeds commitlimit under standard overcommit while physical memory is available.">Memory pressure checks on Linux now follow <code>/proc/sys/vm/overcommit_memory</code>, preventing false low-memory warnings and premature language server restarts when <code>Committed_AS</code> exceeds <code>CommitLimit</code> under standard overcommit while physical memory is available.</li>
+          <li data-text="the settings watcher creates the settings directory before watching it on a clean profile, so settings.json and keymap.json changes take effect immediately without a restart.">The settings watcher creates the settings directory before watching it on a clean profile, so <code>settings.json</code> and <code>keymap.json</code> changes take effect immediately without a restart.</li>
+          <li data-text="jdk discovery on unix also checks ~/.jenv/versions.">JDK discovery on Unix also checks <code>~/.jenv/versions</code>.</li>
+          <li data-text="the jdk download link targets the current operating system instead of always pointing to windows, and missing-tool instructions show platform-appropriate binary names and paths.">The JDK download link targets the current operating system instead of always pointing to Windows, and missing-tool instructions show platform-appropriate binary names and paths.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Gradle <span class="count">3</span></h3>
+        <ul>
+          <li data-text="projects using older gradle versions (such as gradle 3.3), including nested gradle subprojects inside maven repositories, no longer receive unsupported --no-scan (gradle 4.3+) or --no-configuration-cache (gradle 6.6+) flags during import, builds, or test runs.">Projects using older Gradle versions (such as Gradle 3.3), including nested Gradle subprojects inside Maven repositories, no longer receive unsupported <code>--no-scan</code> (Gradle 4.3+) or <code>--no-configuration-cache</code> (Gradle 6.6+) flags during import, builds, or test runs.</li>
+          <li data-text="the gradle-to-jdk compatibility table now covers jdk 9 through 16, and the language server import automatically selects a compatible installed jdk for java.import.gradle.java.home when the server jdk is newer than the project's gradle version supports.">The Gradle-to-JDK compatibility table now covers JDK 9 through 16, and the language server import automatically selects a compatible installed JDK for <code>java.import.gradle.java.home</code> when the server JDK is newer than the project's Gradle version supports.</li>
+          <li data-text="built-in gradle init scripts for project model reading, profiling, and test execution now support older gradle apis (testruntime fallback, eager task configuration before 4.9, cacheif guard, and resolvedmoduleversion.id lookup).">Built-in Gradle init scripts for project model reading, profiling, and test execution now support older Gradle APIs (<code>testRuntime</code> fallback, eager task configuration before 4.9, <code>cacheIf</code> guard, and <code>ResolvedModuleVersion.id</code> lookup).</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Markdown <span class="count">1</span></h3>
+        <ul>
+          <li data-text="remote images in markdown preview download on a bounded worker pool (up to 4 concurrent downloads) instead of blocking the shared background executor.">Remote images in Markdown preview download on a bounded worker pool (up to 4 concurrent downloads) instead of blocking the shared background executor.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Security <span class="count">1</span></h3>
+        <ul>
+          <li data-text="updated serde_json to 1.0.157.">Updated <code>serde_json</code> to <code>1.0.157</code>.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.36" data-version="0.1.36" data-total="6">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.1.36" aria-label="Link to Arro 0.1.36">#</a>
+        <h2><span class="rel-name">Arro</span> 0.1.36</h2>
+        <p class="rel-meta"><time datetime="2026-12-07T08:47:51Z">7 December 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.36">Release page</a></p>
+      </header>
+      
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor and window <span class="count">2</span></h3>
+        <ul>
+          <li data-text="editor splits keep their configured ratio instead of collapsing the left group to a narrow strip on empty groups or long lines. restoring a saved split layout preserves the split widths.">Editor splits keep their configured ratio instead of collapsing the left group to a narrow strip on empty groups or long lines. Restoring a saved split layout preserves the split widths.</li>
+          <li data-text="the built-in spelling dictionary recognizes etc, jenkins, and deserializable.">The built-in spelling dictionary recognizes <code>etc</code>, <code>jenkins</code>, and <code>deserializable</code>.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Debugger <span class="count">1</span></h3>
+        <ul>
+          <li data-text="evaluate expression (alt+f8) pre-fills the expression from the selected variable in the variables tree or the last expression from the session history when the editor has no selection and no expression under the caret. an empty field shows an expression placeholder."><strong>Evaluate Expression</strong> (Alt+F8) pre-fills the expression from the selected variable in the Variables tree or the last expression from the session history when the editor has no selection and no expression under the caret. An empty field shows an <code>Expression</code> placeholder.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>HTTP client <span class="count">1</span></h3>
+        <ul>
+          <li data-text="http requests run on a dedicated worker thread instead of blocking the shared background executor pool, keeping the rest of the ide responsive during slow requests and run all requests.">HTTP requests run on a dedicated worker thread instead of blocking the shared background executor pool, keeping the rest of the IDE responsive during slow requests and <strong>Run All Requests</strong>.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Git <span class="count">1</span></h3>
+        <ul>
+          <li data-text="continuing a rebase, cherry-pick, or revert no longer fails or blocks when git_editor is set in the environment.">Continuing a rebase, cherry-pick, or revert no longer fails or blocks when <code>GIT_EDITOR</code> is set in the environment.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="fixed">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Fixed <span class="count">1</span></h3>
+        <ul>
+          <li data-text="opening a file in a running windows instance flushes the acknowledgement on the named pipe before disconnecting, preventing intermittent failures when launching a second instance under load.">Opening a file in a running Windows instance flushes the acknowledgement on the named pipe before disconnecting, preventing intermittent failures when launching a second instance under load.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.35" data-version="0.1.35" data-total="29">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.1.35" aria-label="Link to Arro 0.1.35">#</a>
+        <h2><span class="rel-name">Arro</span> 0.1.35</h2>
+        <p class="rel-meta"><time datetime="2026-12-03T20:54:49Z">3 December 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.35">Release page</a></p>
+      </header>
+      
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor <span class="count">5</span></h3>
+        <ul>
+          <li data-text="the documentation of a completion row opens beside the list and never covers the list, also near the bottom of the window.">The documentation of a completion row opens beside the list and never covers the list, also near the bottom of the window.</li>
+          <li data-text="quick documentation no longer overflows the stack on large javadoc. arro.exe gets an 8 mb stack on windows and the trees of documentation are bounded and flatter."><strong>Quick Documentation</strong> no longer overflows the stack on large javadoc. <code>arro.exe</code> gets an 8 MB stack on Windows and the trees of documentation are bounded and flatter.</li>
+          <li data-text="code vision sits above the annotations of a declaration. methods that a framework such as spring calls no longer say &quot;no usages&quot;.">Code vision sits above the annotations of a declaration. Methods that a framework such as Spring calls no longer say &quot;no usages&quot;.</li>
+          <li data-text="a java file shows the icon of its type: interface, enum, record, annotation or abstract class, in the project tree, tabs, recent files, search and the commit window.">A Java file shows the icon of its type: interface, enum, record, annotation or abstract class, in the project tree, tabs, recent files, search and the commit window.</li>
+          <li data-text="enter takes the blanks after the caret with it, so the next line keeps the indent of the line above."><strong>Enter</strong> takes the blanks after the caret with it, so the next line keeps the indent of the line above.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Window and lists <span class="count">2</span></h3>
+        <ul>
+          <li data-text="the title bar shortens the branch first, then moves the menu to its overflow row, then shortens the run configuration, so the window buttons stay in the window. names end with an ellipsis.">The title bar shortens the branch first, then moves the menu to its overflow row, then shortens the run configuration, so the window buttons stay in the window. Names end with an ellipsis.</li>
+          <li data-text="recent files keeps a gap before the path. endpoints and beans are trees with the same rows as the project tree. long labels end with an ellipsis.">Recent Files keeps a gap before the path. Endpoints and Beans are trees with the same rows as the project tree. Long labels end with an ellipsis.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Consoles <span class="count">5</span></h3>
+        <ul>
+          <li data-text="the consoles of run, debug and services select text with the mouse, copy with ctrl+c, select all with ctrl+a and offer copy in their menu. shift extends the selection and it follows wrapped lines.">The consoles of Run, Debug and Services select text with the mouse, copy with Ctrl+C, select all with Ctrl+A and offer Copy in their menu. Shift extends the selection and it follows wrapped lines.</li>
+          <li data-text="ctrl+c and ctrl+a in a console without a selection go on to the rest of the window, so the test tree and the variables copy their rows again.">Ctrl+C and Ctrl+A in a console without a selection go on to the rest of the window, so the test tree and the variables copy their rows again.</li>
+          <li data-text="a drag past the edge of a console scrolls it and the selection follows. a console filtered by text copies only the lines it shows.">A drag past the edge of a console scrolls it and the selection follows. A console filtered by text copies only the lines it shows.</li>
+          <li data-text="a text field draws the line as one text with the selection and the caret over it, so selecting no longer moves glyphs.">A text field draws the line as one text with the selection and the caret over it, so selecting no longer moves glyphs.</li>
+          <li data-text="maven prints its output as utf-8, so cyrillic and symbols in the build log no longer turn into question marks.">Maven prints its output as UTF-8, so Cyrillic and symbols in the build log no longer turn into question marks.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Database <span class="count">6</span></h3>
+        <ul>
+          <li data-text="the tree walks with the keyboard: arrows move, right opens a source and connects it, left folds a row, enter opens the data of a table, ctrl+shift+f10 opens the console of the source with the focus, ctrl+c copies the row.">The tree walks with the keyboard: arrows move, Right opens a source and connects it, Left folds a row, Enter opens the data of a table, Ctrl+Shift+F10 opens the console of the source with the focus, Ctrl+C copies the row.</li>
+          <li data-text="a source opens to the schema the driver names (for h2, public). system schemas are never the default, even on a new empty database.">A source opens to the schema the driver names (for H2, <code>PUBLIC</code>). System schemas are never the default, even on a new empty database.</li>
+          <li data-text="a refused connection removes the &quot;reading the schema…&quot; line and leaves the error under the source.">A refused connection removes the &quot;Reading the schema…&quot; line and leaves the error under the source.</li>
+          <li data-text="the password dialog returns the focus to the tree, so the next ctrl+shift+f10 opens the console instead of a run configuration.">The password dialog returns the focus to the tree, so the next Ctrl+Shift+F10 opens the console instead of a run configuration.</li>
+          <li data-text="ctrl+enter closes the completion list of the console before the result appears.">Ctrl+Enter closes the completion list of the console before the result appears.</li>
+          <li data-text="a data tab names its source, schema and table in the status bar. the console that the ide saves itself shows no unsaved mark.">A data tab names its source, schema and table in the status bar. The console that the IDE saves itself shows no unsaved mark.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Git <span class="count">3</span></h3>
+        <ul>
+          <li data-text="the graph column of the log follows the lanes of the filtered list. the history of one file keeps the width of its own rows instead of the width of the whole repository.">The graph column of the log follows the lanes of the filtered list. The history of one file keeps the width of its own rows instead of the width of the whole repository.</li>
+          <li data-text="repository diff opens on the first difference and scrolls to the change past folded imports and label rows.">Repository Diff opens on the first difference and scrolls to the change past folded imports and label rows.</li>
+          <li data-text="comparison panes show no code vision rows and do not collapse folds when they open.">Comparison panes show no code vision rows and do not collapse folds when they open.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Run, build and tests <span class="count">4</span></h3>
+        <ul>
+          <li data-text="choose run/debug configuration lists the target at the caret, the configurations with their icons and edit configurations. find action knows run… and debug…."><strong>Choose Run/Debug Configuration</strong> lists the target at the caret, the configurations with their icons and Edit Configurations. Find Action knows Run… and Debug….</li>
+          <li data-text="a test run in a multi-module maven project runs in the module of its tests.">A test run in a multi-module Maven project runs in the module of its tests.</li>
+          <li data-text="maven gets the jdk named by the release in parent poms, from the disk or the local repository.">Maven gets the JDK named by the release in parent POMs, from the disk or the local repository.</li>
+          <li data-text="a test aborted by a failed assumption counts as ignored, not failed.">A test aborted by a failed assumption counts as ignored, not failed.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Debugger <span class="count">1</span></h3>
+        <ul>
+          <li data-text="variables show the size of collections and maps as size = n in grey after the identity. the value of a collection in the line of the editor shows it too.">Variables show the size of collections and maps as <code>size = N</code> in grey after the identity. The value of a collection in the line of the editor shows it too.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="fixed">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Fixed <span class="count">3</span></h3>
+        <ul>
+          <li data-text="a refactoring that writes a closed file takes the line ends of the server's new text from the file, so a crlf file no longer gets cr cr lf from the edit onward.">A refactoring that writes a closed file takes the line ends of the server's new text from the file, so a CRLF file no longer gets CR CR LF from the edit onward.</li>
+          <li data-text="a stray line indented with two spaces no longer makes a file indented with four look indented by two.">A stray line indented with two spaces no longer makes a file indented with four look indented by two.</li>
+          <li data-text="a script keeps an escaped semicolon in a step. a script that cannot be read closes the window with a failure.">A script keeps an escaped semicolon in a step. A script that cannot be read closes the window with a failure.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.1.34" data-version="0.1.34" data-total="40">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.34" aria-label="Link to Arro 0.1.34">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.34</h2>
-        <p class="rel-meta"><time datetime="2026-11-30T13:02:00Z">30 November 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.34">Release page</a></p>
+        <p class="rel-meta"><time datetime="2026-11-30T13:02:00Z">30 November 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.1.34">Release page</a></p>
       </header>
       <p class="rel-summary">A polish release, made from days of using Arro on a real Spring project. The editor, the debugger, the menus, Git and the database tools got smoother, and many small things that looked off now look right.</p>
       <section class="rel-group" data-kind="improved">
@@ -1221,7 +1484,7 @@
       </section>
     </article>
 
-    <article class="release" id="v0.1.16" data-version="0.1.16" data-total="23">
+    <article class="release" id="v0.1.16" data-version="0.1.16" data-total="22">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.16" aria-label="Link to Arro 0.1.16">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.16</h2>
@@ -1257,11 +1520,10 @@
         </ul>
       </section>
       <section class="rel-group" data-kind="fixed">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Fixed <span class="count">5</span></h3>
+        <h3><span class="kind-mark" aria-hidden="true"></span>Fixed <span class="count">4</span></h3>
         <ul>
           <li data-text="typing in a large merge result no longer eats memory: the editor counts the widest line once per frame and caches it.">Typing in a large merge result no longer eats memory: the editor counts the widest line once per frame and caches it.</li>
           <li data-text="the debugger adapter closes cleanly when its last session ends.">The debugger adapter closes cleanly when its last session ends.</li>
-          <li data-text="linux and macos: the whole test suite is green on both systems.">Linux and macOS: the whole test suite is green on both systems.</li>
           <li data-text="---">---</li>
           <li data-text="license: gpl-3.0-or-later. arro is free and open-source software; see license.">License: GPL-3.0-or-later. Arro is free and open-source software; see <a href="https://github.com/PabloSensei/arro/blob/main/LICENSE">LICENSE</a>.</li>
         </ul>
@@ -1364,7 +1626,7 @@
       </section>
     </article>
 
-    <article class="release" id="v0.1.12" data-version="0.1.12" data-total="4">
+    <article class="release" id="v0.1.12" data-version="0.1.12" data-total="1">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.12" aria-label="Link to Arro 0.1.12">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.12</h2>
@@ -1375,14 +1637,6 @@
         <h3><span class="kind-mark" aria-hidden="true"></span>Fixed <span class="count">1</span></h3>
         <ul>
           <li data-text="terminal: programs started in the terminal stop with it. with powershell 7 from the microsoft store a program could outlive its terminal, for example one started while the window was closing or one with a console of its own. window programs you start from the terminal, such as an editor or a browser, keep running after the terminal closes."><strong>Terminal:</strong> programs started in the terminal stop with it. With PowerShell 7 from the Microsoft Store a program could outlive its terminal, for example one started while the window was closing or one with a console of its own. Window programs you start from the terminal, such as an editor or a browser, keep running after the terminal closes.</li>
-        </ul>
-      </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">3</span></h3>
-        <ul>
-          <li data-text="every release is now a draft until its windows, linux and macos archives are all attached and checked, so a release never appears without its downloads.">Every release is now a draft until its Windows, Linux and macOS archives are all attached and checked, so a release never appears without its downloads.</li>
-          <li data-text="a live smoke run presses every button of the side stripes and closes the window with a program running in the terminal before each release.">A live smoke run presses every button of the side stripes and closes the window with a program running in the terminal before each release.</li>
-          <li data-text="the build only re-checks the parts of the project a change touches.">The build only re-checks the parts of the project a change touches.</li>
         </ul>
       </section>
     </article>
@@ -1403,7 +1657,7 @@
       </section>
     </article>
 
-    <article class="release" id="v0.1.10" data-version="0.1.10" data-total="8">
+    <article class="release" id="v0.1.10" data-version="0.1.10" data-total="5">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.10" aria-label="Link to Arro 0.1.10">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.10</h2>
@@ -1425,17 +1679,9 @@
           <li data-text="shift+cmd+up and shift+cmd+down move the line in the editor.">Shift+Cmd+Up and Shift+Cmd+Down move the line in the editor.</li>
         </ul>
       </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">3</span></h3>
-        <ul>
-          <li data-text="the linux download is smaller: the program no longer carries its debug info.">The Linux download is smaller: the program no longer carries its debug info.</li>
-          <li data-text="the language server and debugger clients are now tested against real servers for another language (python), to keep the core free of java-only assumptions.">The language server and debugger clients are now tested against real servers for another language (Python), to keep the core free of Java-only assumptions.</li>
-          <li data-text="the readme explains how to install on linux and macos.">The README explains how to install on Linux and macOS.</li>
-        </ul>
-      </section>
     </article>
 
-    <article class="release" id="v0.1.9" data-version="0.1.9" data-total="6">
+    <article class="release" id="v0.1.9" data-version="0.1.9" data-total="4">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.9" aria-label="Link to Arro 0.1.9">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.9</h2>
@@ -1451,16 +1697,9 @@
           <li data-text="closing a project window releases its file watchers and tool windows."><strong>Closing a project window</strong> releases its file watchers and tool windows.</li>
         </ul>
       </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">2</span></h3>
-        <ul>
-          <li data-text="arro builds on systems without a release of its own, such as linux on arm; updates are turned off there.">Arro builds on systems without a release of its own, such as Linux on ARM; updates are turned off there.</li>
-          <li data-text="the release now builds a linux archive as well as the macos one. neither has been tried on a real machine yet, so windows remains the supported download.">The release now builds a Linux archive as well as the macOS one. Neither has been tried on a real machine yet, so Windows remains the supported download.</li>
-        </ul>
-      </section>
     </article>
 
-    <article class="release" id="v0.1.8" data-version="0.1.8" data-total="5">
+    <article class="release" id="v0.1.8" data-version="0.1.8" data-total="3">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.8" aria-label="Link to Arro 0.1.8">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.8</h2>
@@ -1475,16 +1714,9 @@
           <li data-text="find in files: the suggested file mask follows the files of the project when they arrive after the dialog opened, as long as you have not typed a mask yourself."><strong>Find in Files:</strong> the suggested file mask follows the files of the project when they arrive after the dialog opened, as long as you have not typed a mask yourself.</li>
         </ul>
       </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">2</span></h3>
-        <ul>
-          <li data-text="the updater picks the archive of the system it runs on, and the release can now carry linux and macos archives built by github actions. they are not tested on real machines yet, so windows remains the only supported download.">The updater picks the archive of the system it runs on, and the release can now carry Linux and macOS archives built by GitHub Actions. They are not tested on real machines yet, so Windows remains the only supported download.</li>
-          <li data-text="on macos the tool windows, run and debug use the keys of intellij idea for macos.">On macOS the tool windows, Run and Debug use the keys of IntelliJ IDEA for macOS.</li>
-        </ul>
-      </section>
     </article>
 
-    <article class="release" id="v0.1.7" data-version="0.1.7" data-total="3">
+    <article class="release" id="v0.1.7" data-version="0.1.7" data-total="2">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.7" aria-label="Link to Arro 0.1.7">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.7</h2>
@@ -1503,15 +1735,9 @@
           <li data-text="search everywhere: when a group of results arrives late, the row you moved to with the keys stays selected instead of jumping back to the first row."><strong>Search Everywhere:</strong> when a group of results arrives late, the row you moved to with the keys stays selected instead of jumping back to the first row.</li>
         </ul>
       </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">1</span></h3>
-        <ul>
-          <li data-text="arro is now built and tested on windows, linux and macos on every push, and several tests that failed only under load wait for the event they need instead of a clock. there is no macos or linux download yet.">Arro is now built and tested on Windows, Linux and macOS on every push, and several tests that failed only under load wait for the event they need instead of a clock. There is no macOS or Linux download yet.</li>
-        </ul>
-      </section>
     </article>
 
-    <article class="release" id="v0.1.6" data-version="0.1.6" data-total="4">
+    <article class="release" id="v0.1.6" data-version="0.1.6" data-total="2">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.6" aria-label="Link to Arro 0.1.6">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.6</h2>
@@ -1525,16 +1751,9 @@
           <li data-text="hot swap: a class that the build writes while the debugger is still reloading the previous batch is no longer lost; the next build project reloads it."><strong>Hot swap:</strong> a class that the build writes while the debugger is still reloading the previous batch is no longer lost; the next <em>Build Project</em> reloads it.</li>
         </ul>
       </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">2</span></h3>
-        <ul>
-          <li data-text="typing and moving the caret now update only the status bar and the tab title instead of asking the whole window to redraw. more of this work is coming.">Typing and moving the caret now update only the status bar and the tab title instead of asking the whole window to redraw. More of this work is coming.</li>
-          <li data-text="macos groundwork: platform layer, a cmd keymap that follows intellij idea for macos, a native menu bar and an arro.app bundle. arro is now built and tested on windows, linux and macos on every push. there is no macos or linux download yet.">macOS groundwork: platform layer, a Cmd keymap that follows IntelliJ IDEA for macOS, a native menu bar and an <code>Arro.app</code> bundle. Arro is now built and tested on Windows, Linux and macOS on every push. There is no macOS or Linux download yet.</li>
-        </ul>
-      </section>
     </article>
 
-    <article class="release" id="v0.1.5" data-version="0.1.5" data-total="5">
+    <article class="release" id="v0.1.5" data-version="0.1.5" data-total="3">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.1.5" aria-label="Link to Arro 0.1.5">#</a>
         <h2><span class="rel-name">Arro</span> 0.1.5</h2>
@@ -1547,13 +1766,6 @@
           <li data-text="diff has its own view: the right pane of a diff shares the text and undo history with the file's tab, but scrolling, carets and folds in the diff no longer move the tab. folding a block keeps the matching chunks level on both sides."><strong>Diff has its own view:</strong> the right pane of a diff shares the text and undo history with the file's tab, but scrolling, carets and folds in the diff no longer move the tab. Folding a block keeps the matching chunks level on both sides.</li>
           <li data-text="recently edited files: show edited only in recent files (ctrl+e) and in the ctrl+tab switcher now lists files you edited recently, also after saving and after reopening the project. recently changed files in find action opens it directly."><strong>Recently edited files:</strong> <em>Show edited only</em> in Recent Files (Ctrl+E) and in the Ctrl+Tab switcher now lists files you edited recently, also after saving and after reopening the project. <em>Recently Changed Files</em> in Find Action opens it directly.</li>
           <li data-text="branch tree: the git branches popup groups remote branches by remote and splits names like feature/login into folders. turn it off with group by directory in the popup menu or on the git settings page. ←/→ fold and unfold, the search opens folders with matches."><strong>Branch tree:</strong> the Git branches popup groups remote branches by remote and splits names like <code>feature/login</code> into folders. Turn it off with <em>Group by Directory</em> in the popup menu or on the Git settings page. ←/→ fold and unfold, the search opens folders with matches.</li>
-        </ul>
-      </section>
-      <section class="rel-group" data-kind="hood">
-        <h3><span class="kind-mark" aria-hidden="true"></span>Under the hood <span class="count">2</span></h3>
-        <ul>
-          <li data-text="the process, terminal and file layers now build and pass their tests on linux. there is no linux download yet; it comes in a later release, together with macos.">The process, terminal and file layers now build and pass their tests on Linux. There is no Linux download yet; it comes in a later release, together with macOS.</li>
-          <li data-text="tests no longer leave temporary folders behind.">Tests no longer leave temporary folders behind.</li>
         </ul>
       </section>
     </article>
