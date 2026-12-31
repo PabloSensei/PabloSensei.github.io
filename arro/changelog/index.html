@@ -49,7 +49,7 @@
     <canvas data-art="arro" data-t="1.2" aria-hidden="true"></canvas>
     <div class="wrap">
       <h1 class="brand" id="page-h">Changelog</h1>
-      <p class="lede">All <span data-arro-count>40</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.2.0</span>, from <span data-arro-date>28 Dec 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
+      <p class="lede">All <span data-arro-count>41</span> releases of Arro, newest first. The latest is <span class="mono" data-arro-version>0.2.1</span>, from <span data-arro-date>31 Dec 2026</span>. Search the notes, or pick the kinds of change you care about.</p>
     </div>
   </section>
 
@@ -81,11 +81,49 @@
 
     <div class="releases" id="releases">
     <!-- releases:start -->
-    <article class="release is-latest" id="v0.2.0" data-version="0.2.0" data-total="19">
+    <article class="release is-latest" id="v0.2.1" data-version="0.2.1" data-total="9">
+      <header class="rel-head">
+        <a class="rel-anchor" href="#v0.2.1" aria-label="Link to Arro 0.2.1">#</a>
+        <h2><span class="rel-name">Arro</span> 0.2.1</h2>
+        <p class="rel-meta"><time datetime="2026-12-31T10:41:17Z">31 December 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.2.1">Release page</a></p>
+      </header>
+      <p class="rel-summary">This release brings <a href="https://github.com/PabloSensei/arro-jls/releases/tag/v0.3.0">arro-jls 0.3.0</a>. Updating is recommended for everyone on 0.2.0.</p>
+      <section class="rel-group" data-kind="fixed">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Fixed <span class="count">3</span></h3>
+        <ul>
+          <li data-text="the java language server stopped when completion was asked after certain characters, such as ₽, some emoji and japanese letters, also in comments.">The Java language server stopped when completion was asked after certain characters, such as <code>₽</code>, some emoji and Japanese letters, also in comments.</li>
+          <li data-text="a failure in one request no longer stops the language server.">A failure in one request no longer stops the language server.</li>
+          <li data-text="errors and completion could be out of date after an edit until the file was opened again. the file is now checked once more when you pause.">Errors and completion could be out of date after an edit until the file was opened again. The file is now checked once more when you pause.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Editor <span class="count">2</span></h3>
+        <ul>
+          <li data-text="completion while typing in very large files is about twice as fast, with less than half the memory.">Completion while typing in very large files is about twice as fast, with less than half the memory.</li>
+          <li data-text="many more mistakes are found: wrong results of lambdas and method references, wrong generic arguments, unresolved types and imports, missing overrides. of 1,000 typical mistakes put into real projects, 92% are now reported instead of 78%.">Many more mistakes are found: wrong results of lambdas and method references, wrong generic arguments, unresolved types and imports, missing overrides. Of 1,000 typical mistakes put into real projects, 92% are now reported instead of 78%.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Debugger <span class="count">3</span></h3>
+        <ul>
+          <li data-text="lambdas and method references work in evaluate, watches, breakpoint conditions and log messages, for example pets.stream().filter(p -&gt; p.getage() &gt; 3).map(pet::getname).tolist().">Lambdas and method references work in Evaluate, watches, breakpoint conditions and log messages, for example <code>pets.stream().filter(p -&gt; p.getAge() &gt; 3).map(Pet::getName).toList()</code>.</li>
+          <li data-text="double and float values are shown in full, as java prints them."><code>double</code> and <code>float</code> values are shown in full, as Java prints them.</li>
+          <li data-text="breakpoint conditions are evaluated faster.">Breakpoint conditions are evaluated faster.</li>
+        </ul>
+      </section>
+      <section class="rel-group" data-kind="improved">
+        <h3><span class="kind-mark" aria-hidden="true"></span>Good to know <span class="count">1</span></h3>
+        <ul>
+          <li data-text="arro-jls finds most of the errors javac reports, but it is not a compiler: keep running your build.">arro-jls finds most of the errors <code>javac</code> reports, but it is not a compiler: keep running your build.</li>
+        </ul>
+      </section>
+    </article>
+
+    <article class="release" id="v0.2.0" data-version="0.2.0" data-total="19">
       <header class="rel-head">
         <a class="rel-anchor" href="#v0.2.0" aria-label="Link to Arro 0.2.0">#</a>
         <h2><span class="rel-name">Arro</span> 0.2.0</h2>
-        <p class="rel-meta"><time datetime="2026-12-28T18:38:15Z">28 December 2026</time> <span class="tag-latest">Latest</span> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.2.0">Release page</a></p>
+        <p class="rel-meta"><time datetime="2026-12-28T18:38:15Z">28 December 2026</time> · <a href="https://github.com/PabloSensei/arro/releases/tag/v0.2.0">Release page</a></p>
       </header>
       
       <section class="rel-group" data-kind="improved">

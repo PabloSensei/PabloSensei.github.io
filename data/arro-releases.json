@@ -1,63 +1,202 @@
 {
  "repo": "PabloSensei/arro",
- "generatedAt": "2026-12-28T18:39:16.421Z",
+ "generatedAt": "2026-12-31T10:41:40.040Z",
  "latest": {
-  "version": "0.2.0",
-  "tag": "v0.2.0",
-  "date": "2026-12-28T18:38:15Z",
-  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.2.0",
+  "version": "0.2.1",
+  "tag": "v0.2.1",
+  "date": "2026-12-31T10:41:17Z",
+  "url": "https://github.com/PabloSensei/arro/releases/tag/v0.2.1",
   "assets": [
    {
-    "name": "arro-0.2.0-windows-x86_64.zip",
+    "name": "arro-0.2.1-windows-x86_64.zip",
     "os": "windows",
     "label": "Windows 11 · x86-64 · zip",
     "order": 0,
-    "size": 38640270,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-windows-x86_64.zip"
+    "size": 39647063,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-windows-x86_64.zip"
    },
    {
-    "name": "arro_0.2.0_amd64.deb",
+    "name": "arro_0.2.1_amd64.deb",
     "os": "linux",
     "label": "Debian, Ubuntu · .deb",
     "order": 1,
-    "size": 36836106,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro_0.2.0_amd64.deb"
+    "size": 37451948,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro_0.2.1_amd64.deb"
    },
    {
-    "name": "arro-0.2.0-1.x86_64.rpm",
+    "name": "arro-0.2.1-1.x86_64.rpm",
     "os": "linux",
     "label": "Fedora, RHEL, openSUSE · .rpm",
     "order": 2,
-    "size": 50261886,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-1.x86_64.rpm"
+    "size": 50967743,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-1.x86_64.rpm"
    },
    {
-    "name": "arro-0.2.0-linux-x86_64.tar.gz",
+    "name": "arro-0.2.1-linux-x86_64.tar.gz",
     "os": "linux",
     "label": "Any glibc 2.35+ distro · tar.gz",
     "order": 3,
-    "size": 50700271,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-linux-x86_64.tar.gz"
+    "size": 51409769,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-linux-x86_64.tar.gz"
    },
    {
-    "name": "arro-0.2.0-macos-aarch64.dmg",
+    "name": "arro-0.2.1-macos-aarch64.dmg",
     "os": "macos",
     "label": "Apple silicon · .dmg",
     "order": 4,
-    "size": 44691330,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.dmg"
+    "size": 45715357,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-macos-aarch64.dmg"
    },
    {
-    "name": "arro-0.2.0-macos-aarch64.zip",
+    "name": "arro-0.2.1-macos-aarch64.zip",
     "os": "macos",
     "label": "Apple silicon · zip",
     "order": 5,
-    "size": 38782472,
-    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.0/arro-0.2.0-macos-aarch64.zip"
+    "size": 39461306,
+    "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-macos-aarch64.zip"
    }
   ]
  },
  "releases": [
+  {
+   "version": "0.2.1",
+   "tag": "v0.2.1",
+   "date": "2026-12-31T10:41:17Z",
+   "url": "https://github.com/PabloSensei/arro/releases/tag/v0.2.1",
+   "prerelease": false,
+   "summary": [
+    "This release brings <a href=\"https://github.com/PabloSensei/arro-jls/releases/tag/v0.3.0\">arro-jls 0.3.0</a>. Updating is recommended for everyone on 0.2.0."
+   ],
+   "notes": [],
+   "sections": [
+    {
+     "kind": "fixed",
+     "title": "Fixed",
+     "items": [
+      {
+       "html": "The Java language server stopped when completion was asked after certain characters, such as <code>₽</code>, some emoji and Japanese letters, also in comments.",
+       "text": "The Java language server stopped when completion was asked after certain characters, such as ₽, some emoji and Japanese letters, also in comments.",
+       "lead": null
+      },
+      {
+       "html": "A failure in one request no longer stops the language server.",
+       "text": "A failure in one request no longer stops the language server.",
+       "lead": null
+      },
+      {
+       "html": "Errors and completion could be out of date after an edit until the file was opened again. The file is now checked once more when you pause.",
+       "text": "Errors and completion could be out of date after an edit until the file was opened again. The file is now checked once more when you pause.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Editor",
+     "items": [
+      {
+       "html": "Completion while typing in very large files is about twice as fast, with less than half the memory.",
+       "text": "Completion while typing in very large files is about twice as fast, with less than half the memory.",
+       "lead": null
+      },
+      {
+       "html": "Many more mistakes are found: wrong results of lambdas and method references, wrong generic arguments, unresolved types and imports, missing overrides. Of 1,000 typical mistakes put into real projects, 92% are now reported instead of 78%.",
+       "text": "Many more mistakes are found: wrong results of lambdas and method references, wrong generic arguments, unresolved types and imports, missing overrides. Of 1,000 typical mistakes put into real projects, 92% are now reported instead of 78%.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Debugger",
+     "items": [
+      {
+       "html": "Lambdas and method references work in Evaluate, watches, breakpoint conditions and log messages, for example <code>pets.stream().filter(p -&gt; p.getAge() &gt; 3).map(Pet::getName).toList()</code>.",
+       "text": "Lambdas and method references work in Evaluate, watches, breakpoint conditions and log messages, for example pets.stream().filter(p -> p.getAge() > 3).map(Pet::getName).toList().",
+       "lead": null
+      },
+      {
+       "html": "<code>double</code> and <code>float</code> values are shown in full, as Java prints them.",
+       "text": "double and float values are shown in full, as Java prints them.",
+       "lead": null
+      },
+      {
+       "html": "Breakpoint conditions are evaluated faster.",
+       "text": "Breakpoint conditions are evaluated faster.",
+       "lead": null
+      }
+     ]
+    },
+    {
+     "kind": "improved",
+     "title": "Good to know",
+     "items": [
+      {
+       "html": "arro-jls finds most of the errors <code>javac</code> reports, but it is not a compiler: keep running your build.",
+       "text": "arro-jls finds most of the errors javac reports, but it is not a compiler: keep running your build.",
+       "lead": null
+      }
+     ]
+    }
+   ],
+   "counts": {
+    "new": 0,
+    "improved": 6,
+    "fixed": 3,
+    "hood": 0,
+    "limits": 0
+   },
+   "assets": [
+    {
+     "name": "arro-0.2.1-windows-x86_64.zip",
+     "os": "windows",
+     "label": "Windows 11 · x86-64 · zip",
+     "order": 0,
+     "size": 39647063,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-windows-x86_64.zip"
+    },
+    {
+     "name": "arro_0.2.1_amd64.deb",
+     "os": "linux",
+     "label": "Debian, Ubuntu · .deb",
+     "order": 1,
+     "size": 37451948,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro_0.2.1_amd64.deb"
+    },
+    {
+     "name": "arro-0.2.1-1.x86_64.rpm",
+     "os": "linux",
+     "label": "Fedora, RHEL, openSUSE · .rpm",
+     "order": 2,
+     "size": 50967743,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-1.x86_64.rpm"
+    },
+    {
+     "name": "arro-0.2.1-linux-x86_64.tar.gz",
+     "os": "linux",
+     "label": "Any glibc 2.35+ distro · tar.gz",
+     "order": 3,
+     "size": 51409769,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-linux-x86_64.tar.gz"
+    },
+    {
+     "name": "arro-0.2.1-macos-aarch64.dmg",
+     "os": "macos",
+     "label": "Apple silicon · .dmg",
+     "order": 4,
+     "size": 45715357,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-macos-aarch64.dmg"
+    },
+    {
+     "name": "arro-0.2.1-macos-aarch64.zip",
+     "os": "macos",
+     "label": "Apple silicon · zip",
+     "order": 5,
+     "size": 39461306,
+     "url": "https://github.com/PabloSensei/arro/releases/download/v0.2.1/arro-0.2.1-macos-aarch64.zip"
+    }
+   ]
+  },
   {
    "version": "0.2.0",
    "tag": "v0.2.0",
