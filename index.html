@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paweł Januszko · Rust &amp; Java, native desktop tools</title>
-<meta name="description" content="Paweł Januszko, software engineer. Native desktop tools in Rust and Java: Arro, a Java IDE written in Rust; Arro Data, a native SQL client and database IDE; arro-jls, a Java language server without a JVM; Bowyer, one window for every AI coding agent; Dictate, offline dictation on any CPU; Tunetop; AI Translator.">
+<meta name="description" content="Paweł Januszko, software engineer. Native desktop tools in Rust and Java: Arro, a Java IDE written in Rust; Arro Data, a native SQL client and database IDE; arro-jls, a Java language server without a JVM; Bowyer, one window for every AI coding agent; Dictate, tiny and fully local dictation; Tunetop; AI Translator.">
 <link rel="canonical" href="https://pablosensei.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Paweł Januszko">
@@ -138,10 +138,10 @@
   <div class="box-stage">
     <div class="box-floor" aria-hidden="true"></div>
     <div class="box-turn" tabindex="0" role="group" aria-roledescription="3D box" aria-label="Dictate box. Arrow keys turn it, Enter turns it over.">
-      <div class="face front" aria-hidden="true"><canvas class="art" data-art="dictate"></canvas><div class="front-type"><div><div class="pname brand">Dictate</div><div class="ptag">Offline push-to-talk dictation</div></div><div></div><div class="pfor">For Windows · macOS · Linux</div><span class="sticker"><small>Fully</small><small>offline</small></span></div></div>
-      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">Dictate</div><ul class="checks"><li>Runs on any CPU, no GPU</li><li>Types into any app</li><li>75 languages</li></ul><p class="reqline"><b>Requires</b> Windows 10 or 11 · macOS 11+ · Linux X11</p><div class="barcode"><svg data-barcode="DICTATE"></svg><span>DICTATE 0.4.0</span></div></div></div>
+      <div class="face front" aria-hidden="true"><canvas class="art" data-art="dictate"></canvas><div class="front-type"><div><div class="pname brand">Dictate</div><div class="ptag">Tiny, fast, fully local dictation</div></div><div></div><div class="pfor">For Windows · macOS · Linux</div><span class="sticker"><small>Fully</small><small>offline</small></span></div></div>
+      <div class="face back" aria-hidden="true"><div class="back-inner"><div class="bname brand">Dictate</div><ul class="checks"><li>2 MB program, 40 MB with the model</li><li>0.1 s per phrase, no GPU</li><li>75 languages, any app</li></ul><p class="reqline"><b>Requires</b> Windows 10 or 11 · macOS 11+ · Linux X11</p><div class="barcode"><svg data-barcode="DICTATE"></svg><span>DICTATE 0.4.0</span></div></div></div>
       <div class="face right spine" aria-hidden="true"><div class="stack"><span class="sname">Dictate</span><span class="mono">0.4.0</span></div></div>
-      <div class="face left spine" aria-hidden="true"><div class="stack"><span class="sname">Rust · whisper.cpp</span></div></div>
+      <div class="face left spine" aria-hidden="true"><div class="stack"><span class="sname">Rust · TinyASR</span></div></div>
       <div class="face top" aria-hidden="true"><img src="/assets/img/projects/dictate-logo.svg" alt=""></div>
       <div class="face bottom" aria-hidden="true"></div>
     </div>
@@ -299,11 +299,11 @@
       <div class="reveal">
         <div class="spread-id"><img src="/assets/img/projects/dictate-logo.svg" width="64" height="64" alt=""><h2 class="brand" id="dictate-h">Dictate</h2></div>
         <p class="kind">Rust · TinyASR · MIT licence</p>
-        <p class="pitch">Private, offline push-to-talk dictation. Hold a key, speak, let go: the text is typed into whatever app you are in.</p>
+        <p class="pitch">Tiny, fast and entirely on your computer. Hold a key, speak, let go: the text is typed into whatever app you are in.</p>
         <div class="panel"><ul class="checks">
-          <li><span><strong>Your voice never leaves the computer.</strong> The only downloads are updates and extra language packs, through the system curl. Block it in the firewall and dictation keeps working.</span></li>
-          <li><span><strong>About 0.1 s</strong> to recognise a five-second phrase on four CPU threads (i7-13700KF), measured by the author. No GPU needed.</span></li>
-          <li><span><strong>A 40 MB download</strong> with the speech model inside, 75 languages, automatic updates. Vocabulary hints, autocorrect rules, a choice of microphone.</span></li>
+          <li><span><strong>Fully local.</strong> Your voice never leaves the computer: no cloud, no account, no telemetry. The only downloads are updates and extra language packs, through the system curl. Block it in the firewall and dictation keeps working.</span></li>
+          <li><span><strong>Fast: about 0.1 s</strong> for a five-second phrase, around 50 times faster than you say it. On four CPU threads (i7-13700KF), measured by the author, with no GPU.</span></li>
+          <li><span><strong>Tiny: a 2 MB program,</strong> 40 MB with the speech model inside. Unpack and speak. 75 languages, vocabulary hints, autocorrect rules, automatic updates.</span></li>
         </ul></div>
         <p class="links"><a class="primary" href="https://github.com/PabloSensei/dictate">Repository <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 11 11 5M6.2 5H11v4.8"/></svg></a><a href="https://github.com/PabloSensei/dictate/releases/latest">Download 0.4.0</a></p>
       </div>
